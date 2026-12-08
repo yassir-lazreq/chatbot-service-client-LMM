@@ -1,0 +1,24 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "instruction": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "category": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "intent": {
+      "dtype": "large_string",
+      "_type": "Value"
+    },
+    "response": {
+      "dtype": "large_string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
