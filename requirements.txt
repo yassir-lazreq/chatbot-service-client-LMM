@@ -1,16 +1,19 @@
-# Core data and model tooling
-datasets
-transformers
-accelerate
-peft
-bitsandbytes
-torch
-trl
+# Core ML
+torch>=2.1
+transformers>=4.45,<4.48
+accelerate>=0.34
+peft>=0.12
+trl>=0.11,<0.13
+bitsandbytes>=0.43
+datasets>=2.20
 
-# Evaluation and application
+# Evaluation
 evaluate
-bert-score
-nltk
+sacrebleu
 rouge-score
+bert-score
+
+# App
 streamlit
 python-dotenv
+openai
