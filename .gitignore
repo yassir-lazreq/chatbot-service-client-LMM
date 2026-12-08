@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datasets and generated outputs
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/eval/*
+!data/eval/.gitkeep
+data/eval/*
+!data/eval/.gitkeep
+adapters/lora/*
+!adapters/lora/.gitkeep
+adapters/qlora/*
+!adapters/qlora/.gitkeep
+results/training_logs/*
+!results/training_logs/.gitkeep
+results/metrics.csv
+results/human_eval.csv
+
+# Notebook and tooling artifacts
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+dist/
+build/

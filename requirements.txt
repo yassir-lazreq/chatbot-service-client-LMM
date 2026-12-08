@@ -1,0 +1,16 @@
+# Core data and model tooling
+datasets
+transformers
+accelerate
+peft
+bitsandbytes
+torch
+trl
+
+# Evaluation and application
+evaluate
+bert-score
+nltk
+rouge-score
+streamlit
+python-dotenv
