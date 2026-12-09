@@ -1,0 +1,22 @@
+[
+    {
+        "instruction": "need help to take a quick look at bill #00108",
+        "baseline_response": "I'm sorry, but I cannot see or access your bills directly. However, if you have an online banking account, you should be able to log in and view the details of Bill #00108 within your account dashboard. If not, you may need to contact your bank's customer service for assistance.\n\nIf you're having trouble logging into your account or finding specific information, please provide me with any relevant login credentials (username and password) so that I can assist you further."
+    },
+    {
+        "instruction": "i dont know how to cncel purchase {{Order Number}}",
+        "baseline_response": "I'm sorry, but as an AI language model, I don't have access to your personal information or the ability to cancel purchases directly. However, you can usually find instructions on how to cancel a purchase by checking the \"My Account\" section of the website where you made the purchase. If you're unable to locate these instructions, you may want to contact their customer service for assistance. They should be able to guide you through the process of canceling your order."
+    },
+    {
+        "instruction": "do you have a method to submit some feedback?",
+        "baseline_response": "Yes, I'm here to help! If you have any questions or need assistance with something, please feel free to ask and I'll do my best to assist you."
+    },
+    {
+        "instruction": "see under what circumstances can I ask to be refunded",
+        "baseline_response": "Certainly! Here are some common situations where you might be eligible for a refund:\n\n1. **Product Issues**: If the product is defective, damaged, or not as described upon delivery.\n2. **Service Issues**: If the service provided was inadequate, slow, or did not meet your expectations.\n3. **Order Errors**: If there were mistakes in placing your order (e.g., incorrect size, color mismatch).\n4. **Shipping Problems**: If the shipping process was delayed, and the item arrived damaged or incomplete.\n5. **Payment Issues**: If you paid for an item but it never shipped due to payment issues.\n6. **Refusal of Goods**: If you decide that you no longer want the product after receiving it.\n\nIt's important"
+    },
+    {
+        "instruction": "where can i lodge a claim against ur company",
+        "baseline_response": "As an AI language model, I do not belong to any specific company or organization. However, you can typically file a complaint or claim with the appropriate consumer protection agency in your country if you feel that your rights have been violated by a business or service provider.\n\nIn some countries, there may also be other ways to resolve disputes, such as through arbitration or mediation. It's important to research the laws and regulations governing consumer protection in your area before filing a complaint."
+    }
+]
