@@ -66,6 +66,7 @@ def train():
         max_seq_length=1024,        # Qwen can handle this easily
         tokenizer=tokenizer,
         args=training_args,
+        callbacks=[EarlyStoppingCallback(early_stopping_patience=2)]
     )
 
     print("Starting training...")
