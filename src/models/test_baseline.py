@@ -18,11 +18,12 @@ def generate_baseline():
 
     # Load 5 samples from the test set we created
     print("Loading test data...")
-    dataset = load_dataset("json", data_files="data/processed/test.jsonl", split="train")    samples = dataset.select(range(5))
+    dataset = load_dataset("json", data_files="data/processed/test.jsonl", split="train")
+    samples = dataset.select(range(5))
+    
     results = []
     for i, item in enumerate(samples):
         # Extract just the user prompt from the formatted text to avoid double templating
-        # (A simpler way is to just use the raw instruction from the dataset, but we'll extract it)
         full_text = item["text"]
         user_prompt = full_text.split("<|im_start|>user\n")[1].split("<|im_end|>")[0].strip()
         
@@ -55,7 +56,7 @@ def generate_baseline():
     os.makedirs("data/eval", exist_ok=True)
     with open("data/eval/baseline_outputs.json", "w") as f:
         json.dump(results, f, indent=4)
-    print("Saved to ../data/eval/baseline_outputs.json")
+    print("Saved to data/eval/baseline_outputs.json")
 
 if __name__ == "__main__":
     generate_baseline()
