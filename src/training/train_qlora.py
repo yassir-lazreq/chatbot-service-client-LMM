@@ -47,6 +47,8 @@ def train():
         task_type="CAUSAL_LM",
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
     )
+    
+    model = get_peft_model(model, peft_config)
 
     print("Setting up Training Arguments...")
     training_args = TrainingArguments(
@@ -69,7 +71,7 @@ def train():
         model=model,
         train_dataset=dataset,
         eval_dataset=val_dataset,
-        peft_config=peft_config,
+        # peft_config=peft_config,
         dataset_text_field="text",
         max_seq_length=1024,
         tokenizer=tokenizer,
