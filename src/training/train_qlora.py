@@ -49,12 +49,15 @@ def train():
     )
     
     model = get_peft_model(model, peft_config)
-
+    model.enable_input_require_grads() # <--- ADD THIS LINE
+    model.gradient_checkpointing_enable() # <--- ADD THIS LINE
+    
     print("Setting up Training Arguments...")
     training_args = TrainingArguments(
         output_dir=OUTPUT_DIR,
         per_device_train_batch_size=4,
         gradient_accumulation_steps=4,
+        gradient_checkpointing=True,  # Enable gradient checkpointing
         learning_rate=2e-4,
         num_train_epochs=10,
         logging_steps=10,
