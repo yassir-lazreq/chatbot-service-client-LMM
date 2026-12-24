@@ -1,11 +1,14 @@
 # Core ML
 torch>=2.1
-transformers>=4.45,<4.48
+transformers>=4.45
 accelerate>=0.34
 peft>=0.12
-trl>=0.11,<0.13
 bitsandbytes>=0.43
 datasets>=2.20
+huggingface_hub>=0.24
+pandas>=2.0
+numpy>=1.24
+tqdm>=4.66
 
 # Evaluation
 evaluate

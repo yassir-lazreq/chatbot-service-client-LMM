@@ -1,74 +1,183 @@
-"""
-Clean and normalize the dataset based on exploration findings.
+"""Normalize and validate source examples.
+
+This module is designed for a remote-first workflow:
+  - Run once locally (CPU-only) or on the Vast.ai instance to produce cleaned data.
+  - The output is deterministic and idempotent — can be re-run safely.
+  - Preserves `{{Entity}}` placeholders; does NOT strip them.
+  - Drops the dataset's linguistic `flags` column.
+
+Typical pipeline usage:
+    from src.data.clean import clean_examples
+    df = clean_examples(raw_df)
+    df.to_json("data/processed/cleaned.jsonl", orient="records", lines=True, force_ascii=False)
 """
 
-import re
 import os
+import re
+import unicodedata
+
 import pandas as pd
-from datasets import Dataset, load_from_disk
-from dotenv import load_dotenv
-
-load_dotenv()
-
-DATA_DIR = os.getenv("DATA_DIR", "data")
 
 
-def clean_text(text: str) -> str:
-    """Basic text normalization."""
-    if not isinstance(text, str):
-        return ""
-    # Strip whitespace
-    text = text.strip()
-    # Replace multiple spaces/newlines with a single space
-    text = re.sub(r"\s+", " ", text)
-    # Add space before entity if stuck to a word (e.g., "invoice{{" -> "invoice {{")
-    text = re.sub(r"(\w)(\{\{)", r"\1 \2", text)
+# ────────────────────────────────────────────────────────────────────
+# Regex patterns
+# ──────────────────────────────────────────────────────────────────
+# Entity placeholders — must be preserved exactly
+ENTITY_PATTERN = re.compile(r"\{\{.*?\}\}")
+
+# Whitespace normalization
+MULTI_WS = re.compile(r"\s+")
+
+# Unicode normalization form (NFKC recommended for LLMs)
+NFC = unicodedata.normalize
+
+
+# ────────────────────────────────────────────────────────────────────
+# Core cleaning functions
+# ──────────────────────────────────────────────────────────────────
+
+
+def _normalize_text(text: str) -> str:
+    """Normalize a single text string.
+
+    Steps:
+      1. NFKC Unicode normalization
+      2. Collapse multiple whitespace to single space
+      3. Strip leading/trailing whitespace
+    """
+    text = NFC("NFKC", str(text))
+    text = MULTI_WS.sub(" ", text)
+    return text.strip()
+
+
+def _preserve_entities(text: str) -> str:
+    """Ensure `{{Entity}}` placeholders are not accidentally modified.
+
+    Currently a no-op placeholder — kept for future extensions (e.g., entity
+    normalization, entity count validation).
+    """
     return text
 
 
-def fix_entities(text: str) -> str:
-    """Fix nested or malformed entity tags."""
-    # Fix multiple opening braces like {{{{Account Category}}
-    text = text.replace("{{{{", "{{")
-    # Fix multiple closing braces like {{Account Category}}}}
-    text = text.replace("}}}}", "}}")
-    # Fix missing closing brace at the end of an entity
-    text = re.sub(r"(\{\{[^\}]+)$", r"\1}}", text)
-    return text
+# ────────────────────────────────────────────────────────────────────
+# Public API
+# ────────────────────────────────────────────────────────────────────
 
 
-def process_dataset():
-    print("Loading raw dataset...")
-    ds = load_from_disk(os.path.join(DATA_DIR, "raw"))["train"]
-    df = ds.to_pandas()
+def clean_examples(df: pd.DataFrame) -> pd.DataFrame:
+    """Clean a raw DataFrame fresh from HF.
 
-    print(f"Original rows: {len(df)}")
+    Operations:
+      - NFKC Unicode normalization on text columns
+      - Whitespace collapsing
+      - Strip null/empty rows
+      - Remove exact duplicate (instruction, response) pairs
+      - Drop the linguistic `flags` column (keeps text columns untouched)
 
-    # 1. Clean text
-    print("Normalizing text...")
-    df["instruction"] = df["instruction"].apply(clean_text)
-    df["response"] = df["response"].apply(clean_text)
+    Args:
+        df: Raw DataFrame with columns: flags, instruction, category, intent, response.
 
-    # 2. Fix entity tags
-    print("Fixing entity tags...")
-    df["instruction"] = df["instruction"].apply(fix_entities)
-    df["response"] = df["response"].apply(fix_entities)
+    Returns:
+        Cleaned DataFrame with instruction/category/intent/response (+ optional
+        extra columns such as `text` if already present).
+    """
+    if df is None or df.empty:
+        raise ValueError("Input DataFrame is empty or None.")
 
-    # 3. Drop unnecessary columns
-    print("Dropping 'flags' column...")
-    if "flags" in df.columns:
-        df = df.drop(columns=["flags"])
+    # Work on a copy to avoid mutating the original
+    df = df.copy()
 
-    # Convert back to Dataset
-    ds_clean = Dataset.from_pandas(df)
-    
-    out_dir = os.path.join(DATA_DIR, "processed")
-    os.makedirs(out_dir, exist_ok=True)
-    ds_clean.save_to_disk(out_dir)
-    
-    print(f"Cleaned dataset saved to {out_dir}. Final rows: {len(ds_clean)}")
-    print(f"Columns: {ds_clean.column_names}")
+    # Drop the dataset's linguistic flags column (not used for training)
+    df = df.drop(columns=["flags"], errors="ignore")
+
+    # Normalize text columns
+    for col in ["instruction", "response"]:
+        if col in df.columns:
+            df[col] = df[col].apply(_normalize_text)
+
+    # Preserve entities (no-op currently, but explicit for clarity)
+    for col in ["instruction", "response"]:
+        if col in df.columns:
+            df[col] = df[col].apply(_preserve_entities)
+
+    # Remove rows where instruction or response is empty after normalization
+    before = len(df)
+    df = df.dropna(subset=["instruction", "response"])
+    df = df[~df["instruction"].str.strip().eq("")]
+    df = df[~df["response"].str.strip().eq("")]
+    after = len(df)
+    if after < before:
+        print(f"[clean] Removed {before - after} rows with empty instructions/responses.")
+
+    # Remove exact duplicate (instruction, response) pairs
+    before = len(df)
+    df = df.drop_duplicates(subset=["instruction", "response"], keep="first")
+    after = len(df)
+    if after < before:
+        print(f"[clean] Removed {before - after} exact duplicate (instruction, response) pairs.")
+
+    # Reset index
+    df = df.reset_index(drop=True)
+
+    return df
 
 
+def validate_schema(df: pd.DataFrame) -> bool:
+    """Check that DataFrame has the expected columns and non-empty text.
+
+    Returns True if valid, False otherwise.
+    """
+    expected = {"instruction", "category", "intent", "response"}
+    actual = set(df.columns)
+    missing = expected - actual
+    if missing:
+        print(f"[clean] Schema mismatch: missing columns {missing}")
+        return False
+    if df["instruction"].isnull().any() or df["response"].isnull().any():
+        print("[clean] Null values found in instruction or response")
+        return False
+    if (df["instruction"].str.strip() == "").any() or (df["response"].str.strip() == "").any():
+        print("[clean] Empty strings found in instruction or response")
+        return False
+    return True
+
+
+# ────────────────────────────────────────────────────────────────────
+# CLI when run directly
+# ──────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    process_dataset()
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Clean Bitext dataset")
+    parser.add_argument("--input", type=str, default=None, help="Path to input CSV (from HF)")
+    parser.add_argument("--output", type=str, default=None, help="Path to write cleaned data")
+    parser.add_argument("--as-jsonl", action="store_true", help="Write output as JSONL instead of CSV")
+
+    args = parser.parse_args()
+
+    # Load data
+    if args.input and os.path.exists(args.input):
+        df = pd.read_csv(args.input)
+    else:
+        # Try loading from the load module
+        from src.data.load import load_bitext_dataset
+
+        df = load_bitext_dataset("train")
+        print(f"Loaded {len(df)} rows from HF dataset.")
+
+    # Clean
+    print(f"[clean] Starting with {len(df)} rows...")
+    cleaned = clean_examples(df)
+    print(f"[clean] Result: {len(cleaned)} rows after cleaning.")
+
+    # Output
+    if args.output:
+        if args.as_jsonl:
+            cleaned.to_json(args.output, orient="records", lines=True, force_ascii=False)
+        else:
+            cleaned.to_csv(args.output, index=False)
+        print(f"💾 Wrote cleaned data to {args.output}")
+    else:
+        # Just print summary to stdout
+        print(cleaned.columns.tolist())
+        print(cleaned.head(3).to_string())

@@ -7,6 +7,9 @@ __pycache__/
 # Data (large / regenerated)
 data/raw/
 data/processed/*.jsonl
+data/processed/*.arrow
+data/processed/dataset_info.json
+data/processed/state.json
 
 # Logs
 results/training_logs/*.log
