@@ -95,7 +95,7 @@ streamlit run app/streamlit_app.py --server.port 8501
 
 | Base model | LoRA adapter | QLoRA adapter |
 |------------|--------------|---------------|
-| ![Base model](docs/screenshots/vLLM%20base%20model%20test.png) | ![LoRA](docs/screenshots/vLLM%20Lora%20test.png) | ![QLoRA](docs/screenshots/vLLM%20QLora%20test.png) |
+| ![Base model](docs/screenshots/base_model.png) | ![LoRA](docs/screenshots/lora.png) | ![QLoRA](docs/screenshots/qlora.png) |
 
 ## Repository Structure
 - `data/raw/`: cached raw HF dataset (gitignored).
