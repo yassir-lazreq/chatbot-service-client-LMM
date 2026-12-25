@@ -1,0 +1,902 @@
+[
+  {
+    "instruction": "need help to take a quick look at bill #00108",
+    "prompt": "need help to take a quick look at bill #00108",
+    "response": "I'm on it! I understand your need for assistance in quickly accessing the details of your bill with number {{Invoice Number}}. Let me guide you through the process step by step so that we can find the information you're looking for. First, could you please confirm if you are referring to an online or physical bill? This will help me provide you with more accurate instructions tailored to your specific situation.",
+    "reference": "Positively! I'm here to assist you with taking a quick look at your bill with the number #{{Invoice Number}}. To access your bill, please log in to your account on our website and navigate to the \"Billing\" section. You should be able to find the bill you're looking for by entering the bill number or selecting the corresponding date range. If you encounter any difficulties or have further questions, feel free to let me know. I'm here to ensure you have a seamless experience!",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "i dont know how to cncel purchase {{Order Number}}",
+    "prompt": "i dont know how to cncel purchase {{Order Number}}",
+    "response": "I'm on the same page, your uncertainty about canceling your purchase with the order number {{Order Number}}. Let me guide you through the process step by step: 1. Sign into Your Account: Begin by logging in to your {{Online Company Portal Info}} using your credentials. 2. Access Your Orders: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section of your account. 3. Locate the Purchase: Look for the specific purchase associated with the order number {{Order Number}} and click on it. 4. Initiate Cancellation: Within the purchase details, you should find an option labeled '{{Online Order Interaction}}'. Please select this option to proceed with the cancellation request. 5. Follow Any Additional Steps: The system may prompt you with some questions or require additional information to complete the cancellation process. Kindly provide any necessary details as instructed. If you encounter any difficulties along the way or have further inquiries, our dedicated team is available during {{Customer Support Hours}} at {{Customer Support Phone Number}} or via Live Chat on our website at {{Website URL}}. We're here to assist you every step of the way and ensure your satisfaction.",
+    "reference": "I'm following your confusion about canceling your purchase with the order number {{Order Number}}. Let me guide you through the process: 1. Log into Your Account: Access our platform by signing in to your {{Online Company Portal Info}}. 2. Navigate to Your Orders: Once logged in, find the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' tab. 3. Locate Your Order: Look for the purchase with the order number {{Order Number}} and click on it. 4. Initiate the Cancellation: You should see an option labeled '{{Online Order Interaction}}' associated with your purchase. Please select this. 5. Complete Any Necessary Steps: The system might prompt you to confirm the cancellation or provide additional details. Please follow the instructions. If you encounter any difficulties or have more questions during the process, our dedicated team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. We are committed to ensuring your satisfaction and resolving any concerns you may have about canceling your purchase.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "do you have a method to submit some feedback?",
+    "prompt": "do you have a method to submit some feedback?",
+    "response": "I'll do my best! We greatly value your feedback and strive to provide a seamless process for submitting it. You can easily share your thoughts, suggestions, or any other comments with us through our website's feedback form. Simply visit our website and navigate to the \"Contact Us\" page where you will find a dedicated section for submitting feedback. Our team is eagerly waiting to hear from you and appreciate every detail you contribute. Let me know if there's anything else I can assist you with!",
+    "reference": "I'm on it! We have an efficient and user-friendly method for you to submit feedback. Your insights are invaluable to us, and we'd be more than happy to listen to your thoughts. You can easily submit your feedback through our website by navigating to the 'Feedback' section. Alternatively, if you prefer a more direct approach, you can reach out to our customer support team through phone, email, or live chat. They are readily available to assist you and collect your valuable feedback. We genuinely appreciate your willingness to share your thoughts and help us enhance our services. Let me know if there's anything else I can assist you with!",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "review"
+  },
+  {
+    "instruction": "see under what circumstances can I ask to be refunded",
+    "prompt": "see under what circumstances can I ask to be refunded",
+    "response": "I'll do my best! I completely understand your desire for clarity on the circumstances in which you can request a refund. Let me provide you with an overview: 1. **Product/Service Defect:** If you receive a product or service that has a defect or doesn't meet the description provided, you would typically qualify for a refund. 2. **Cancellation within Grace Period:** Should you change your mind about a purchase and decide to cancel it within the specified grace period, you should generally be eligible for a refund. 3. **Unauthorized Charges:** If you notice any charges on your account that you didn't authorize or recognize, we will investigate them thoroughly and assist you accordingly. 4. **Event Cancellation:** In the unfortunate event of a cancellation without a rescheduled date, if you have purchased tickets for an event, you would usually be entitled to a refund. 5. **Duplicate Charges:** If you discover duplicate charges for the same item, please inform us immediately so that we can rectify the situation promptly. 6. **Non-receipt of Goods:** If you haven't received your ordered product within the expected timeframe, you may qualify for a refund. It's important to note that each vendor or service provider might have specific nuances in their",
+    "reference": "For sure! I understand your desire to have a clear understanding of the situations in which you can request a refund. Here are some common circumstances in which you may be eligible for a refund: 1. **Product/Service Defect:** If the product or service you received is defective, damaged, or doesn't meet your expectations, you can usually request a refund. 2. **Cancellation within Grace Period:** If you change your mind about a purchase and cancel it within the specified grace period, you should be able to receive a refund. 3. **Non-delivery of Goods:** If you ordered a product and it hasn't been delivered within the expected timeframe, you may qualify for a refund. 4. **Unauthorized Charges:** If you notice any unauthorized charges on your account that you didn't initiate, please let us know. We will investigate the issue and assist you with a refund if necessary. 5. **Event Cancellation:** If you purchased tickets for an event that gets canceled without a rescheduled date, you would typically be eligible for a refund. 6. **Duplicate Charges:** If you accidentally get charged multiple times for the same item, reach out to us, and we will help you resolve the issue and issue a refund if applicable. These are just a few examples, and the specific refund policy may vary depending on the product, service, or vendor. I recommend reviewing the terms and conditions or contacting the vendor directly for more information about their refund policy. If you have a specific order or concern, please provide me with the relevant details such as the order number, and I will be happy to look into it and assist you further. Your satisfaction is our top priority! Is there anything else I can help you with?",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "check_refund_policy"
+  },
+  {
+    "instruction": "where can i lodge a claim against ur company",
+    "prompt": "where can i lodge a claim against ur company",
+    "response": "I'm sorry to hear that you're looking to lodge a claim against our company. We take all complaints seriously, and I assure you that we will address your concerns promptly and thoroughly. To initiate the process, please visit our website at {{Website URL}} and navigate to the \"Contact Us\" or \"Support\" section. There, you'll find options to submit a claim form or reach out to our dedicated customer service team for further assistance. Rest assured, we value your feedback and strive to provide the best possible resolution.",
+    "reference": "I'm truly sorry to hear that you need to lodge a claim against our company. Your feedback is important to us, and we want to ensure that your concerns are addressed properly. To proceed with filing a claim, I recommend reaching out to our customer support team. They will provide you with the necessary guidance and assistance throughout the process. You can contact them through our website or by calling our dedicated helpline. Rest assured, we are committed to resolving any issues you may have.",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "complaint"
+  },
+  {
+    "instruction": "check bill from {{Person Name}}",
+    "prompt": "check bill from {{Person Name}}",
+    "response": "I'm on the same wavelength, your need to check the bill associated with Mr. {{Client Last Name}}. Let me assist you in locating that information. Could you please provide me with any additional details such as the date range or specific invoice number? This will help me narrow down the search and find the bill more efficiently. Rest assured, I am here to guide you every step of the way.",
+    "reference": "I appreciate your inquiry about checking the bill from {{Salutation}} {{Client Last Name}}. I understand the importance of retrieving this information for you. To assist you more effectively, could you please provide me with any additional details such as the {{Date Range}} or any specific {{Invoice Number}} associated with the bill? By having these details, I can guide you through the process and ensure a successful retrieval of your bill. Rest assured, I'm here to help you every step of the way.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "is it possible to inform of an issue with online payments?",
+    "prompt": "is it possible to inform of an issue with online payments?",
+    "response": "I'll do my best! We have made it incredibly easy for you to report any issues or concerns regarding your online payments. You can reach out to our dedicated customer support team through various channels, such as phone, email, or live chat. They will be more than happy to assist you in resolving the problem and ensuring a seamless payment experience. Rest assured that we take all reports seriously and work diligently to address them promptly. Thank you for bringing this matter to our attention, and we appreciate your patience while we resolve it.",
+    "reference": "Of course! It is definitely possible to inform us about any issue you are facing with online payments. We are here to assist you in resolving any concerns or problems you may encounter. Your feedback is of utmost importance to us, as it helps us improve our services and provide you with a seamless payment experience. Please feel free to share the specifics of the issue you are facing, and we will work together to find a solution. Thank you for bringing this to our attention and giving us the opportunity to assist you.",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "payment_issue"
+  },
+  {
+    "instruction": "help to check how soon can I expect the purchase",
+    "prompt": "help to check how soon can I expect the purchase",
+    "response": "We understand your eagerness to receive your purchase and would be happy to assist you in checking its estimated arrival time. To provide you with accurate information, could you please provide us with the {{Order Number}} or {{Tracking Number}}? With this information, we will be able to track your order and give you an estimate of when it is expected to arrive. Your patience is greatly appreciated as we work together to ensure a smooth delivery experience for you.",
+    "reference": "We understand your anticipation in wanting to know when you can expect the delivery of your purchase. To provide you with an accurate estimation, could you please provide us with the {{Order Number}} or {{Tracking Number}} associated with your purchase? With this information, we will be able to give you a precise update on the expected delivery date. Thank you for your cooperation!",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_period"
+  },
+  {
+    "instruction": "remove an itemfrom purchase {{Order Number}}",
+    "prompt": "remove an itemfrom purchase {{Order Number}}",
+    "response": "We understand that you need assistance with removing an item from your purchase with the number #{{Order Number}}. We apologize for any inconvenience caused, and we're here to help. To proceed with the removal of the item, could you please provide us with more details about the specific item you would like to remove? This will allow us to take the necessary steps to fulfill your request accurately and efficiently. Thank you for bringing this to our attention, and we appreciate your patience as we work on resolving this matter for you.",
+    "reference": "I'm glad you contacted us to us regarding the removal of an item from purchase number {{Order Number}}. We understand that you may have changed your mind or no longer require a specific item. We are here to assist you in making the necessary modifications to ensure your complete satisfaction. To proceed with the removal, we kindly request you to provide us with the details of the item you wish to remove. Your feedback is invaluable in helping us refine your purchase and improve our services.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "change_order"
+  },
+  {
+    "instruction": "help me check the allowed payment methods",
+    "prompt": "help me check the allowed payment methods",
+    "response": "I'll do my best! I'm here to assist you in checking our accepted payment methods. To view the available options, you can visit our website's \"Payment Methods\" page or refer to your account settings where you will find detailed information about the various payment modalities we accept. If you have any specific questions or need further assistance, please don't hesitate to let me know. Your satisfaction is our top priority!",
+    "reference": "Assuredly! I'm here to help you check the allowed payment methods. We strive to provide our customers with a wide range of options to ensure convenience and flexibility in their transactions. Here is a list of our accepted payment methods: - **Credit/Debit Card:** We accept major card brands such as Visa, Mastercard, and American Express. - **PayPal:** A popular and secure online payment platform. - **Bank Transfer:** Directly transfer funds from your bank account to complete your purchase. - **Apple Pay:** For seamless transactions using your Apple devices. - **Google Pay:** A convenient and fast way to pay with your Google account. Please note that availability may vary depending on your location and the type of products or services you are purchasing. If you have any specific questions or need further assistance with any of these payment methods, feel free to let me know. I'm here to ensure a smooth payment experience for you!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "get invoice from {{Person Name}}",
+    "prompt": "get invoice from {{Person Name}}",
+    "response": "I'm on it! I completely understand your need to retrieve the invoice from {{Salutation}} {{Client Last Name}}. Let me assist you with that right away. Please provide me with some additional information, such as the date range or any specific details related to the invoice you're looking for. This will help me locate the invoice more accurately and efficiently. Rest assured, I'll do my best to ensure you receive the necessary assistance promptly.",
+    "reference": "For sure! I completely understand your request to retrieve the invoice from {{Salutation}} {{Client Last Name}}. Please bear with me while I locate the invoice for you. In the meantime, if you have any other questions or concerns, feel free to let me know. I'm here to assist you.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "i need assistance to locate bill #85632",
+    "prompt": "i need assistance to locate bill #85632",
+    "response": "I'm on it! I understand your need for assistance in locating the details of your bill with number {{Invoice Number}}. Rest assured, I am here to help you find the information you require. To begin, could you please provide me with some additional details such as the date range or any specific keywords related to this bill? This will enable me to narrow down the search and provide you with accurate results. Thank you for reaching out, and together we'll work towards resolving this matter swiftly.",
+    "reference": "I've become conscious that you need assistance with locating your bill with the number #{{Invoice Number}}. Rest assured, I'm here to help you with this. Could you please provide me with any additional information that might be useful, such as the date of the bill or any specific details associated with it? With these details, I can quickly locate the bill for you.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "can I get my bill #12588?",
+    "prompt": "can I get my bill #12588?",
+    "response": "I'll take care of it! I completely understand your request to retrieve the bill with number {{Invoice Number}}. Let me assist you in accessing that information right away. Please bear with me for a moment while I locate the details for you. In the meantime, if you have any other questions or concerns, feel free to let me know. I'm here to help!\"",
+    "reference": "I'll take care of it! I completely understand your need to access bill #{{Invoice Number}}. Let me quickly retrieve it for you. Please give me a moment while I locate the bill in our system. By the way, is there anything else I can assist you with? Feel free to let me know. I'm here to help!",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "is it possible to notify of an issue with signup",
+    "prompt": "is it possible to notify of an issue with signup",
+    "response": "I'll take care of it! We have made the process of notifying us about any issues you encounter during signup as seamless as possible. You can easily report any problems or errors by reaching out to our dedicated customer support team through various channels such as phone, email, or live chat. They will guide you through the necessary steps to inform us about the specific issue you're facing. Rest assured that we value your feedback and strive to provide you with the best possible experience. Thank you for bringing this matter to our attention!",
+    "reference": "Absolutely! We have a dedicated system in place to receive notifications of any issues you may be facing during the signup process. To report a signup issue, you can reach out to our customer support team via live chat on our website, email, or phone. Our support agents are trained to assist you and escalate the matter if needed. The sooner we hear from you, the quicker we can address and resolve the issue. Your feedback is highly valuable to us, so please don't hesitate to reach out.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "registration_problems"
+  },
+  {
+    "instruction": "i dont know what i have to do to remove my {{Account Type}} account",
+    "prompt": "i dont know what i have to do to remove my {{Account Type}} account",
+    "response": "I'm glad you contacted us about removing your {{Account Type}} account. I understand that you're unsure of the steps involved in this process, and I'm here to assist you every step of the way. To cancel your {{Account Type}} account, please follow these instructions: 1. Log into your account on our website or app. 2. Navigate to the account settings or profile section. 3. Look for an option related to account cancellation or subscription management. 4. Follow the prompts or confirmations to initiate the cancellation process. If you encounter any difficulties or need further guidance during this process, don't hesitate to reach out to our dedicated customer support team. They will be more than happy to provide personalized assistance and ensure a smooth account removal experience. Remember, we value your satisfaction and want to make sure everything is taken care of properly.",
+    "reference": "We're here to help to us regarding the removal of your {{Account Type}} account. I understand that you are unsure of the steps involved in canceling it. Rest assured, I'm here to guide you through the process. To remove your {{Account Type}} account, you can either go to the account settings page on our website or contact our customer support team directly. They will provide you with the necessary assistance and ensure a smooth cancellation. If you need any additional information or have any specific questions, please don't hesitate to let me know.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "delete_account"
+  },
+  {
+    "instruction": "I need assistance to notify of problems with a sign-up",
+    "prompt": "I need assistance to notify of problems with a sign-up",
+    "response": "We appreciate your proactive approach in seeking our assistance to report the issues you encountered during the sign-up process. Your feedback is crucial for us to improve our services and ensure a seamless experience for all users. To better understand the specific challenges you faced, could you please provide more details about the problem? This will enable us to address it promptly and offer suitable solutions. Thank you for reaching out to us; we look forward to resolving this matter together.",
+    "reference": "We appreciate you reaching out for assistance in notifying us about the problems you encountered during the sign-up process. Your proactive approach to seeking a resolution is commendable. In order to better understand the issues you faced, could you please provide some specific details about the challenges you encountered? The more information you can share with us, the more effectively we can address the problem and offer a suitable solution. We are here to support you every step of the way and ensure that your sign-up experience is smooth and hassle-free. Thank you for your cooperation and for entrusting us with your concerns.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "registration_problems"
+  },
+  {
+    "instruction": "want assistance talking to an assistant",
+    "prompt": "want assistance talking to an assistant",
+    "response": "Thank you for reaching out! I completely understand that you need assistance in speaking with an assistant. Our team of dedicated human representatives is here to help you every step of the way. To connect you with the right person, could you please provide some more details about your query or concern? This will enable us to ensure that you receive the most accurate and personalized assistance possible. We appreciate your cooperation and look forward to assisting you further.",
+    "reference": "Thank you for reaching out! I appreciate your desire for assistance with talking to an assistant. Rest assured, I'm here to help you connect with the right person who can provide you with the support you need. To expedite the process, could you please let me know the specific topic or query you would like to discuss with the assistant? This way, I can ensure that you are directed to the most knowledgeable individual who can address your concern effectively. Your preferences matter to us, so please take a moment to share any additional details. While you do that, I will make sure to connect you with the perfect assistant for your needs. We're committed to your satisfaction and are eager to assist you!\"",
+    "mode": "qlora",
+    "category": "CONTACT",
+    "intent": "contact_human_agent"
+  },
+  {
+    "instruction": "I need assistance to demand compensations of my money",
+    "prompt": "I need assistance to demand compensations of my money",
+    "response": "I've been informed that you're seeking guidance on how to request compensation for your money. I'm here to help you navigate through this process smoothly. To begin, could you please provide me with more details about the situation? Understanding the specifics will enable me to offer you the most appropriate advice and ensure that your concerns are addressed effectively. Rest assured, I'll be by your side every step of the way, advocating for your rights and working towards a satisfactory resolution.",
+    "reference": "I'm sensitive to the fact that you require assistance in requesting compensations for the amount of money you have invested. It can be frustrating to encounter situations where you feel the need to demand compensation. Rest assured, I'm here to guide you through the process and ensure you feel supported and empowered. To begin, could you please provide me with more details about the specific circumstances that have led to your need for compensation? By understanding the situation thoroughly, I can provide you with suitable advice and options to pursue. Your satisfaction and trust are my utmost priorities, and I will do my best to assist you in resolving this matter.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "get_refund"
+  },
+  {
+    "instruction": "help me to list the payment options",
+    "prompt": "help me to list the payment options",
+    "response": "I'll do my best! I'm here to assist you in listing our available payment methods. We offer various convenient options to cater to your preferences: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express for seamless transactions. - **PayPal:** A widely recognized online payment platform that provides secure and hassle-free payments. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Mobile Wallets:** We also accept popular mobile wallets such as Apple Pay and Google Pay for quick and contactless transactions. These are just a few of the payment methods we provide. If you have any specific questions or need further assistance with any of these options, please feel free to let me know. Your satisfaction is our top priority!",
+    "reference": "We'd be delighted to assist you in listing our available payment options. Here's a comprehensive rundown for your convenience: - **Credit/Debit Card:** We accept major credit and debit cards, including Visa, Mastercard, and American Express, making it effortless for you to complete your purchase securely. - **PayPal:** With PayPal, you can easily and securely make online transactions, providing you with an additional layer of security and convenience. - **Bank Transfer:** You also have the option to make payments through direct bank transfers, allowing you to conveniently transfer funds from your bank account. - **Apple Pay:** If you're an Apple user, you'll be pleased to know that we support Apple Pay, simplifying the checkout process with just a few taps. - **Google Pay:** For those who prefer Google's ecosystem, Google Pay is an available payment option, offering fast and secure transactions. We hope this helps in your decision-making process. If you have any further questions or require more information, please do not hesitate to reach out. Your satisfaction is our top priority!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "can you help me canceling purchase {{Order Number}}?",
+    "prompt": "can you help me canceling purchase {{Order Number}}?",
+    "response": "I'm on the same wavelength, your need for assistance in canceling your purchase with the order number {{Order Number}}. Rest assured, I am here to guide you through this process smoothly. To initiate the cancellation, please follow these steps: 1. Sign into Your Account: Access our platform by signing in to your {{Online Company Portal Info}}. 2. Locate Your Order History: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. Find the Relevant Purchase: Look for the purchase associated with the order number {{Order Number}} and click on it. 4. Initiate Cancellation: Within the order details page, you should find an option labeled '{{Online Order Interaction}}'. Please select that option. 5. Confirm Cancellation: The system may prompt you to confirm the cancellation request. Follow any additional instructions provided. If you encounter any difficulties during the process or have further questions, our dedicated team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or use the Live Chat feature on our website at {{Website URL}}. We appreciate your understanding and cooperation as we work towards resolving this matter promptly.",
+    "reference": "I get it that you need assistance with canceling your purchase with the order number {{Order Number}}. I'm here to help you through the process: 1. **Access Your Account**: Begin by logging in to your {{Online Company Portal Info}} using your credentials. 2. **Navigate to Order History**: Once logged in, find the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. **Locate Your Purchase**: Look for the order with the order number {{Order Number}}. Click on it to view the details. 4. **Initiate Cancellation**: In the order details, you should see a button labeled '{{Online Order Interaction}}' or a similar option. Please click on it to start the cancellation process. 5. **Confirm Cancellation**: The system may ask you to confirm your cancellation by providing additional details or selecting a reason for cancellation. Please follow the prompts and provide the necessary information. 6. **Await Confirmation**: Once you've completed the cancellation steps, you should receive a cancellation confirmation email or notification. If you face any challenges or have further questions, our dedicated team is available during {{Customer Support Hours}}. You can reach us at {{Customer Support Phone Number}} or through the Live Chat feature on our {{Website URL}}. Your satisfaction is our priority, and we're here to make sure your cancellation process goes smoothly.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "shop several articles",
+    "prompt": "shop several articles",
+    "response": "Thank you for considering shopping multiple articles from us! I'm here to assist you in finding the perfect items that meet your needs. To get started, could you please provide me with more details about the specific articles you're interested in? This will help me guide you through our wide range of products and ensure that we find exactly what you're looking for.",
+    "reference": "Thank you for your interest in shopping for several articles! I'm here to assist you in finding the perfect items that meet your requirements. To get started, could you please provide me with some details such as the type of articles you're looking for, any specific brands or styles you prefer, and your budget? This will help me tailor my recommendations and ensure a successful shopping experience for you. Let's make your shopping journey a delightful one!",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "I do not know what to do to acquire a few of your product",
+    "prompt": "I do not know what to do to acquire a few of your product",
+    "response": "Thank you for expressing your interest in acquiring our products! I'm here to guide you through the process step by step, ensuring that it's clear and straightforward. To get started, could you please let me know which specific products you're interested in? Once I have more details, I can provide you with all the necessary information on how to make the purchase successfully.",
+    "reference": "Your input is valuable! I'm picking up that you might feel uncertain about the process of acquiring a few of our products. Let's break it down and make it easier for you. The first step is to browse through our collection and explore the various items we offer. Once you have selected the products you wish to acquire, you can add them to your cart. After that, proceed to the checkout page, where you will be prompted to enter your shipping and payment information. Once the order is successfully placed, we will take care of the rest and ensure that your products are delivered to you in a timely manner. Feel free to ask if you have any further questions or if there's anything specific you'd like assistance with during this process.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "show me in which situations can i request refunds",
+    "prompt": "show me in which situations can i request refunds",
+    "response": "I'll do my best! I completely understand your desire to know the specific situations where you can request a refund. Here's a breakdown of some common scenarios: 1. **Product/Service Defect:** If the product or service you purchased has a defect, doesn't match its description, or is not functioning as expected, you may be eligible for a refund. 2. **Cancellation within Grace Period:** Many companies offer a grace period during which you can cancel your purchase and receive a full refund. Make sure to check the terms and conditions for the duration of this period. 3. **Unauthorized Charges:** If you notice any unfamiliar charges on your account that you didn't authorize, it's important to report them immediately. Most companies have procedures in place to investigate and resolve such issues. 4. **Event Cancellation:** If an event you've purchased tickets for gets canceled without a rescheduled date, you should generally be able to get a refund. However, please note that each company may have different policies regarding cancellations. 5. **Duplicate Charges:** Mistakes happen, and if you find multiple charges for the same item, reach out to the seller or service provider to rectify the situation promptly. 6. **Non-receipt of Goods:**",
+    "reference": "Sure! I'm here to guide you through the different situations in which you can request a refund. Here are some common scenarios: 1. Product/Service Defect: If you receive a defective product or a service that doesn't meet the described standards, you are usually eligible for a refund. 2. Cancellation within Grace Period: If you change your mind about a purchase and cancel it within the specified grace period, you can typically request a refund. 3. Unwanted or Unintentional Purchases: If you accidentally make a purchase or realize that you no longer need the product or service, you can often request a refund. 4. Non-delivery of Goods: If you haven't received your purchased item within the expected delivery time frame, you can usually request a refund. 5. Unauthorized Charges: If you notice any unauthorized charges on your account, it's important to report them immediately to seek a refund. 6. Billing Errors: If you are overcharged, billed multiple times for the same item, or experience any other billing discrepancy, you can request a refund for the additional charges. Please bear in mind that these are general situations, and specific refund policies may vary depending on the vendor or service provider. It's always a good idea to check the terms and conditions or contact the respective entity directly for further details. If you have any specific concerns or need assistance with a particular order, please provide me with the order details, and I'll be more than happy to help you navigate through the refund process.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "check_refund_policy"
+  },
+  {
+    "instruction": "I want help to enter another delivery address",
+    "prompt": "I want help to enter another delivery address",
+    "response": "I've realized you're seeking assistance in entering another delivery address, and I'm here to guide you through the process. To add a new delivery address, please follow these steps: 1. Log in to your account on our website or app. 2. Navigate to the \"My Account\" or \"Profile\" section. 3. Look for the option labeled \"Shipping Addresses\" or something similar. 4. Click on it to access your saved addresses. 5. You should see an option to \"Add New Address\" or \"Edit Shipping Addresses\". Select it. 6. Fill in the required fields with the details of your new delivery address, such as street name, city, state, postal code, etc. 7. Double-check all the entered information for accuracy. 8. Save the changes. If you encounter any issues during this process or if there's anything specific that needs clarification, please let me know so that I can provide further guidance. Your satisfaction is my top priority!",
+    "reference": "I'm here to provide the assistance you need for entering another delivery address. Let's proceed together: 1. Log in to your account on our website. 2. Navigate to the \"My Account\" or \"Profile\" section. 3. Look for the option labeled \"Delivery Addresses\" or something similar. 4. Select the option to \"Add a New Address\" or \"Edit Delivery Addresses\". 5. Fill in the required fields with the details of the new delivery address. 6. Make sure to double-check the accuracy of the information before saving the changes. If you encounter any difficulties or if the process appears different on your account, please let me know, and I'll be glad to assist you further. Your satisfaction is our top priority, and I'm here to help make this process as smooth as possible.",
+    "mode": "qlora",
+    "category": "SHIPPING",
+    "intent": "set_up_shipping_address"
+  },
+  {
+    "instruction": "I try to see what hours I can reach customer assistance",
+    "prompt": "I try to see what hours I can reach customer assistance",
+    "response": "Thank you for reaching out! I completely understand your need to know the operating hours when you can contact our customer assistance team. Our dedicated representatives are available during {{Customer Support Hours}}. If you have any other questions or concerns, feel free to let me know. I'm here to assist you every step of the way!",
+    "reference": "We appreciate your message! It's clear to me that you are trying to determine the hours during which you can reach our customer assistance team. I'm here to provide you with that information. Our customer assistance team is available during {{Customer Support Hours}}. Feel free to reach out to us within that time frame. Is there anything else I can assist you with?",
+    "mode": "qlora",
+    "category": "CONTACT",
+    "intent": "contact_customer_service"
+  },
+  {
+    "instruction": "can uhlp me to see the status of my newsletter subscription",
+    "prompt": "can uhlp me to see the status of my newsletter subscription",
+    "response": "I'll do my best! I'm here to assist you in checking the current status of your newsletter subscription. To provide you with accurate information, could you please provide me with the email address associated with your subscription? Once I have this information, I will be able to look up the details for you. Rest assured that your privacy is important to us, and we handle your data with utmost care.",
+    "reference": "Unquestionably! I can help you with that. In order to check the status of your newsletter subscription, I will need some information from you. Could you please provide me with the email address that you used to subscribe to the newsletter? Once I have that information, I will be able to assist you further in determining the status of your subscription.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "need to know if there is anything new on the restitution",
+    "prompt": "need to know if there is anything new on the restitution",
+    "response": "I'm fully aware of your desire for updates regarding your restitution. Rest assured, I'll do my best to provide you with the latest information. Let me quickly check the status of your refund and see if there have been any recent developments. Please bear with me for a moment while I gather the necessary details. Thank you for your patience.",
+    "reference": "I understand your need to stay updated on the progress of your restitution. I apologize for any inconvenience caused by the delay. Let me check the latest status for you so that we can ensure a positive resolution. Please bear with me for a moment while I gather the information. In the meantime, is there anything else I can assist you with?",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "track_refund"
+  },
+  {
+    "instruction": "how do I download my bills from {{Person Name}}?",
+    "prompt": "how do I download my bills from {{Person Name}}?",
+    "response": "I'm on the same wavelength, your need to download your bills from {{Salutation}} {{Client Last Name}}. To access and download your bills, you can follow these steps: 1. Log in to your account on our website or app. 2. Navigate to the \"Billing\" or \"Invoices\" section. 3. Look for the option to view/download invoices. 4. Select the specific time period or date range for which you want to download the bill. 5. Click on the download button or link provided. If you encounter any difficulties during this process or have further questions, please don't hesitate to let me know. I'm here to assist you every step of the way!",
+    "reference": "I'll take care of it! I completely understand your need to download your bills from {{Person Name}}. To download your bills, please follow these steps: 1. Log in to your account on our website. 2. Navigate to the billing section or account settings. 3. Look for the option to download your invoices or bills. 4. Select the specific timeframe or invoice number you are interested in. 5. Click on the download button to save the bill to your device. If you encounter any difficulties or have any further questions, please don't hesitate to let me know. I'm here to ensure a smooth experience for you in accessing your bills.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "cancel purchase {{Order Number}}",
+    "prompt": "cancel purchase {{Order Number}}",
+    "response": "I've realized you're looking to cancel your purchase with the order number {{Order Number}}. I apologize for any inconvenience this may have caused. To assist you further, please follow these steps: 1. Sign in to Your Account: Access our platform by signing in to your {{Online Company Portal Info}}. 2. Locate Your Order History: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. Find the Relevant Purchase: Look for the purchase associated with the order number {{Order Number}} and click on it. 4. Initiate Cancellation: Within the order details page, you should find an option labeled '{{Online Order Interaction}}'. Please select that option. 5. Confirm Cancellation: The system might prompt you to confirm the cancellation request. Follow the instructions provided to complete the process. If you encounter any difficulties or have additional questions along the way, our dedicated team is available during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through Live Chat on our website at {{Website URL}}. We appreciate your understanding and value your satisfaction as our top priority.",
+    "reference": "I've got that you would like to cancel purchase {{Order Number}}. I apologize for any inconvenience this may have caused you. To proceed with the cancellation, please follow these steps: 1. Sign in to your {{Online Company Portal Info}} using your credentials. 2. Navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. Locate the purchase with the order number {{Order Number}}. 4. Click on the purchase to view the details. 5. Look for the option labeled '{{Online Order Interaction}}' and select it. 6. If prompted, provide any additional information or feedback regarding the cancellation. 7. Confirm the cancellation request. Once the cancellation is submitted successfully, you will receive a confirmation email. If you have any further questions or need any additional assistance, please don't hesitate to contact our customer support team. They are available during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. Thank you for your understanding, and we apologize for any inconvenience caused.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "want help to change several items of purchase {{Order Number}}",
+    "prompt": "want help to change several items of purchase {{Order Number}}",
+    "response": "We appreciate your request for assistance in changing several items on purchase number #{{Order Number}}. We understand that sometimes you may need to make modifications to ensure your satisfaction with the order. To proceed with the changes, could you please provide us with more details about the specific items you would like to modify? This will allow us to better assist you and ensure that we fulfill your requirements accurately. Thank you for reaching out to us, and we look forward to resolving this matter promptly.",
+    "reference": "I'll do my best! We're here to assist you with changing the items in your purchase with order number {{Order Number}}. We understand that sometimes preferences can change, and we want to make sure your order meets your expectations. Please provide us with the specific details of the items you would like to change, and we'll take care of the rest. Your satisfaction is our top priority, and we appreciate the opportunity to make things right for you.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "change_order"
+  },
+  {
+    "instruction": "where can i notify of troubles with payments",
+    "prompt": "where can i notify of troubles with payments",
+    "response": "I'm on it! I understand that you're experiencing troubles with your payments, and I'm here to assist you in notifying us about them. To report any payment issues or concerns, please reach out to our dedicated customer support team through various channels such as phone, email, or live chat. They will guide you through the process and ensure that your feedback is properly documented and addressed by the relevant department. Rest assured, we value your input and are committed to resolving any payment problems you may be facing. Thank you for bringing this matter to our attention.",
+    "reference": "I'm here to help you with any troubles you're experiencing with your payments. You can notify us about these issues by reaching out to our dedicated customer support team. They are available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. Rest assured that our team will promptly address your concerns and work towards finding a resolution for you. We appreciate your feedback and thank you for bringing this to our attention.",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "payment_issue"
+  },
+  {
+    "instruction": "can you help me to see your allowed payment modalities?",
+    "prompt": "can you help me to see your allowed payment modalities?",
+    "response": "I'll do my best! I'm here to assist you in exploring our accepted payment methods. We offer a range of convenient options to cater to different preferences: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express for seamless transactions. - **PayPal:** A trusted online payment platform that provides secure and hassle-free payments. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Apple Pay:** If you're an Apple user, you can take advantage of the quick and easy payment method. - **Google Wallet:** Google's payment system offers fast checkouts for quick and convenient purchases. These are just a few examples of the payment methods we accept. If you have any specific questions or need further assistance with any of these options, please feel free to let me know. Your satisfaction is our top priority!",
+    "reference": "Thank you for reaching out! I'm here to assist you in exploring the payment methods we accept. It's important to us that you have a seamless and convenient experience when making a purchase. Here are the payment modalities we offer: - **Credit/Debit Card:** You can securely use major credit and debit cards like Visa, Mastercard, and American Express. - **PayPal:** A widely recognized and trusted online payment platform. - **Bank Transfer:** Directly transfer funds from your bank account to complete your purchase. - **Apple Pay:** A quick and convenient payment method for Apple users. - **Google Pay:** Use Google's payment system for swift and hassle-free checkouts. Please let me know if you have any questions or if there's anything else I can assist you with. We're committed to providing you with excellent service every step of the way!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "i do not know how i can see the reimbursement current status",
+    "prompt": "i do not know how i can see the reimbursement current status",
+    "response": "I'm on your side that you're unsure about how to check the current status of your reimbursement. Don't worry, I'm here to help! To view the status of your reimbursement, you can log in to your account on our website or mobile app. Once logged in, navigate to the \"My Orders\" section where you should find an option for \"Refunds.\" Clicking on it will provide you with detailed information regarding the progress of your reimbursement. If you encounter any difficulties or have further questions along the way, please don't hesitate to reach out to our dedicated customer support team who will be more than happy to assist you. Remember, we're committed to ensuring transparency and keeping you informed throughout this process.",
+    "reference": "I get it your uncertainty about how to check the current status of your reimbursement. Don't worry, I'm here to help you with that. To provide you with the most accurate and up-to-date information, could you please provide me with your reimbursement reference number or any other relevant details that can assist me in locating your reimbursement record? Once I have that information, I'll be able to provide you with the current status of your reimbursement.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "track_refund"
+  },
+  {
+    "instruction": "I need assistance downloading my invoice #00108",
+    "prompt": "I need assistance downloading my invoice #00108",
+    "response": "Sure! I completely understand your request for assistance in downloading your invoice with the number {{Invoice Number}}. Let me guide you through the process step by step so that you can easily access it. First, please log into your account on our website. Once logged in, navigate to the \"Billing\" or \"Invoices\" section. You should find a list of all your invoices there. Look for the specific invoice number {{Invoice Number}} and click on the download button next to it. This will initiate the download of your invoice to your device. If you encounter any difficulties during this process or have further questions, feel free to let me know. I'm here to help!\"",
+    "reference": "I'll make it happen! I completely understand your need for assistance in downloading your invoice with the number #{{Invoice Number}}. To download your invoice, please follow these steps: 1. Log in to your account on our website. 2. Navigate to the \"Billing\" or \"Invoices\" section. 3. Look for the invoice with the number {{Invoice Number}}. 4. Click on the \"Download\" button next to the invoice. If you encounter any difficulties or have further questions, please don't hesitate to let me know. I'm here to help!",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "want help to retrieve my pin",
+    "prompt": "want help to retrieve my pin",
+    "response": "I'll take care of it! I'm here to assist you in retrieving your PIN code, ensuring that you regain access smoothly and securely. Let's work together to resolve this: 1. To initiate the process, please visit our platform's \"{{PIN Retrieval Page URL}}\". 2. Once there, locate the option labeled \"{{Retrieve PIN}}\" and click on it. 3. You may be prompted with some security questions or required to provide certain information for verification purposes. Please follow the instructions carefully. 4. After successfully verifying your identity, you should receive an email containing detailed instructions on how to reset your PIN code. If you don't see the email in your inbox, kindly check your spam or junk folder as well. 5. Follow the guidelines provided in the email to set up a new PIN code. Remember, if you encounter any difficulties during this process or have further inquiries, feel free to reach out to me. I'm dedicated to helping you throughout every step of the way!\"",
+    "reference": "For sure! I'm here to provide you with the necessary assistance to retrieve your PIN. PINs play a crucial role in maintaining the security and privacy of your account, and I understand the importance of regaining access. To begin the process: 1. Visit the '{{Account Recovery Page}}' on our platform. 2. Once there, you'll be prompted to enter your account details, such as your email address or username, to verify your identity. 3. After successful verification, you'll receive an email with further instructions on how to reset your PIN securely. 4. Ensure you follow the steps outlined in the email carefully to complete the PIN retrieval process. If you encounter any challenges during this process or if the email doesn't arrive as expected, please don't hesitate to reach out to me. Remember, I'm here to support and guide you throughout the journey of regaining access to your PIN.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "I would like to check the compensation status",
+    "prompt": "I would like to check the compensation status",
+    "response": "Thank you for reaching out! I completely understand your desire to check the current status of your compensation. Rest assured, we prioritize transparency in this process. Let me quickly gather the necessary information and provide you with an update on the status of your compensation. While I do that, may I ask if you have any specific concerns or questions regarding your compensation? Your insights will help us serve you better. Thank you for your patience as I assist you further.",
+    "reference": "I'm happy to help! I understand that you would like to check the status of your compensation. We acknowledge the importance of keeping you informed about the progress. Allow me to quickly look into it for you. I appreciate your patience while I gather the necessary information.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "track_refund"
+  },
+  {
+    "instruction": "i cannot find the invoice from {{Person Name}} find it for me",
+    "prompt": "i cannot find the invoice from {{Person Name}} find it for me",
+    "response": "I'm on your side your frustration in not being able to locate the invoice from {{Salutation}} {{Client Last Name}}. Rest assured, I'll do my best to assist you with this matter. To better help you, could you please provide me with any additional details such as the date range or any specific information related to the invoice? This will enable me to narrow down the search and find the invoice you're looking for more efficiently. Thank you for reaching out, and I appreciate your cooperation in resolving this issue.",
+    "reference": "Grateful you reached out to us for help with locating the invoice from {{Salutation}} {{Client Last Name}}. I understand how important it is to find this invoice for you. To assist you further, could you please provide me with additional details such as the date range or any specific information related to the invoice? This will enable me to find the invoice promptly and provide you with the necessary information or assistance. Rest assured, I'm here to support you in every step of this process.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "would it be possible to close my standard account ?",
+    "prompt": "would it be possible to close my standard account ?",
+    "response": "Thank you for contacting us regarding the closure of your standard account. I understand that you would like assistance with this process, and I'm here to help. To proceed with closing your standard account, please provide me with some additional information such as your account username or email address associated with the account. Once I have these details, I will guide you through the necessary steps to close your account securely. Rest assured, we value your decision and want to ensure a smooth experience throughout the process.",
+    "reference": "I'm happy to help! I understand that you would like to close your standard account. We're here to assist you with the process. To proceed with the account closure, I kindly ask you to provide me with some specific information. Could you please verify your account details, such as your account number or the email associated with your standard account? Once we have the necessary information, we will guide you through the steps to close your account. Rest assured, we're committed to making this process as smooth and convenient as possible for you.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "delete_account"
+  },
+  {
+    "instruction": "seebills from {{Person Name}}",
+    "prompt": "seebills from {{Person Name}}",
+    "response": "I'm on the same page, your request to view the bills associated with Mr. {{Client Last Name}}. To assist you further, could you please provide me with any additional details such as the date range or specific bill numbers? This will help me locate the bills more efficiently and ensure that I find the correct information for you. Rest assured, I am here to guide you every step of the way in accessing the necessary information.",
+    "reference": "I'm on your side the importance of accessing your bills from {{Salutation}} {{Client Last Name}}. By having a clear understanding of your billing history, you can stay organized and make informed decisions. I'm here to assist you in this process. Could you please provide me with some additional information such as the {{Date Range}}, any specific {{Billing Category}}, or any other details that might help me locate the bills you are looking for? Rest assured, I'm committed to resolving this for you promptly.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "how can I reset the goddamn access key of my profile?",
+    "prompt": "how can I reset the goddamn access key of my profile?",
+    "response": "I'm on it! I understand that you're frustrated with resetting your access key for your profile, and I apologize for any inconvenience caused. Rest assured, I'm here to assist you in resolving this issue promptly. To reset your access key, please follow these steps: 1. Visit our platform's \"{{Login Page URL}}\". 2. Look for the option labeled \"{{Forgot Access Key}}\" and click on it. 3. You will be prompted to provide some verification details such as your email address or phone number associated with your profile. 4. Once verified, you should receive an email or SMS containing instructions on how to reset your access key. If you don't see the message within a few minutes, please check your spam or junk folder. 5. Follow the instructions provided in the email or SMS carefully to set up a new access key for your profile. If you encounter any difficulties during this process or have further questions, feel free to reach out to me. I'm committed to ensuring that you regain access to your account smoothly and securely.",
+    "reference": "Oh no! I understand how frustrating it can be to forget your access key for your profile. Let me guide you through the process to reset it: 1. Head over to the \"{{Settings}}\" section of our platform. 2. Look for the \"{{Security}}\" or \"{{Password}}\" tab within the account settings. 3. Within this section, you should find an option to reset your access key. 4. Click on the \"{{Reset Access Key}}\" button or link, and a confirmation prompt may appear. 5. Follow the instructions provided in the prompt to complete the access key reset process. If you encounter any difficulties or have further questions, don't hesitate to reach out. We're here to assist you every step of the way in regaining access to your profile securely and efficiently.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "I want to see what shipping options I have, how to do it?",
+    "prompt": "I want to see what shipping options I have, how to do it?",
+    "response": "Ah, the quest for exploring our diverse range of shipping options! Let me guide you through the process: 1. Visit our website at {{Website URL}} and navigate to the product page of the item(s) you're interested in purchasing. 2. On the product page, you'll find an option labeled \"Add to Cart\" or something similar. Click on that to proceed with your purchase. 3. Once you've added the item(s) to your cart, head over to the checkout page. This is usually located at the bottom of the webpage. 4. At the checkout, you should see a section dedicated to shipping information. Here, you can select your preferred shipping option from the available choices. 5. Feel free to explore each shipping method by clicking on its name or icon. Take note of any additional details or requirements associated with each option. 6. After reviewing the various shipping methods, simply choose the one that best suits your needs. If you encounter any difficulties during this process or if you have further questions, don't hesitate to reach out to our customer support team. They are available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat feature on our website. Remember, we strive to provide exceptional service",
+    "reference": "Indeed! I'm here to guide you through the process of exploring our shipping options. To view the available shipping options, please follow these simple steps: 1. Visit our website at {{Website URL}}. 2. Navigate to the product page of the item you're interested in purchasing. 3. Click on the \"Add to Cart\" or \"Buy Now\" button to proceed. 4. On the checkout page, you'll find a section for shipping options. Click on it to expand and view the available choices. 5. Our shipping options will be listed along with their estimated delivery times and any associated costs. 6. Choose the shipping option that best suits your needs by selecting it from the available options. 7. Complete the checkout process by providing the necessary information and confirming your order. If you have any specific questions or need further assistance while navigating through the website, please don't hesitate to ask. I'm here to ensure your shipping experience is seamless and satisfying.",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_options"
+  },
+  {
+    "instruction": "I cannot find my invoice #12588, will you mail it to me?",
+    "prompt": "I cannot find my invoice #12588, will you mail it to me?",
+    "response": "I'm on the same page, your frustration in not being able to locate your invoice with number {{Invoice Number}}. I apologize for any inconvenience caused. To assist you further, could you please provide me with some additional information such as the date range or any other relevant details related to this invoice? This will help us narrow down the search and expedite the process of retrieving your invoice. Rest assured, we are committed to resolving this issue promptly and ensuring that you receive your invoice via email. Thank you for your cooperation.",
+    "reference": "I certainly recognize your concern about not being able to locate your invoice with the number #{{Invoice Number}}. Unfortunately, I am unable to mail the invoice to you directly. However, I can assist you in accessing and downloading the invoice from our system. Allow me just a moment to retrieve the invoice for you. Once I have it, I'll guide you through the process of downloading it. Rest assured, I'm here to help you every step of the way.",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "i cant unsubscribe from ur corporate newsletter",
+    "prompt": "i cant unsubscribe from ur corporate newsletter",
+    "response": "I'm sorry to hear that you're having trouble unsubscribing from our corporate newsletter. I understand how frustrating it can be when you encounter difficulties with the cancellation process. To assist you further, could you please provide me with your email address or any other relevant information associated with your subscription? This will help me locate your account and guide you through the necessary steps to unsubscribe successfully. Rest assured, we value your feedback and want to ensure your satisfaction, so please don't hesitate to reach out for assistance.",
+    "reference": "I'm sorry to hear that you're facing difficulties unsubscribing from our corporate newsletter. I understand how frustrating this can be, and I'll do my best to assist you in resolving this issue. Could you please provide me with the email address you used to subscribe to our newsletter? This information will help me locate your subscription and ensure that you are successfully unsubscribed. Rest assured, your privacy is of utmost importance to us, and we will handle your data with the highest regard. Thank you for bringing this matter to our attention, and I appreciate your patience while we work on finding a solution for you.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "where do I file a claim?",
+    "prompt": "where do I file a claim?",
+    "response": "I'm sorry to hear that you're looking for information on where to file a claim. To ensure that your concern is addressed promptly, please visit our website at {{Website URL}}. On the homepage, you will find a \"Contact Us\" or \"Support\" section. Clicking on this section should direct you to our dedicated claims department page. There, you can fill out the necessary form or reach out to one of our representatives who will assist you further in filing your claim. We value your feedback and appreciate your patience throughout this process.",
+    "reference": "I genuinely apologize for any inconvenience you've faced that has led you to file a claim. Our company takes all complaints seriously, and we have a dedicated team to handle such matters. To ensure that your claim is addressed promptly and efficiently, please reach out to our customer support team. They will guide you through the claim process and provide you with the necessary assistance. You can contact them through our website at {{Website URL}} or by calling our customer support hotline at {{Customer Support Phone Number}}. We value your feedback and will do everything we can to resolve your concerns.",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "complaint"
+  },
+  {
+    "instruction": "I do not know how to send feedback for your services",
+    "prompt": "I do not know how to send feedback for your services",
+    "response": "Thank you for expressing your interest in providing feedback on our services! I'm here to guide you through the process. To submit your valuable insights, you can visit our website and navigate to the \"Contact Us\" or \"Feedback\" section. There, you will find options such as filling out a form, sending an email, or even chatting with one of our representatives directly. We appreciate your willingness to share your thoughts and help us improve our services. Let me know if there's anything else I can assist you with along the way!",
+    "reference": "Oh, no worries at all! I'm here to guide you through the process of sending feedback for our services. Let's get started, shall we? Sending feedback is a breeze. You can do it in a few different ways. One option is to visit our website and look for a \"Feedback\" or \"Contact Us\" page. There, you'll find a form or an email address where you can submit your feedback. Another option is to reach out to our customer service team directly. They would be delighted to assist you in gathering your feedback and ensuring that it reaches the right department. You can get in touch with them via phone, email, or live chat. Just let them know you'd like to share your thoughts and experiences. We truly value your feedback and appreciate you taking the time to reach out. If you have any further questions or need additional assistance, please feel free to let me know!",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "review"
+  },
+  {
+    "instruction": "I can't remember my account password, where to reset it?",
+    "prompt": "I can't remember my account password, where to reset it?",
+    "response": "Oh no! I understand how frustrating it can be when you're unable to recall your account password. Don't worry, we've got you covered! To reset your account password, please follow these steps: 1. Visit our platform's \"{{Login Page URL}}\". 2. Look for the option that says \"{{Forgot Password}}\" and click on it. 3. You will be prompted to enter the email address associated with your account. Please provide the correct email address. 4. Once you've entered your email address, an email containing instructions to reset your password will be sent to your inbox shortly. If you don't see it in your main inbox, please check your spam or junk folder as well. 5. Follow the instructions provided in the email to create a new password for your account. Remember, if you encounter any difficulties during this process or have further questions, feel free to reach out to us. We're here to assist you every step of the way!\"",
+    "reference": "Oh no! I understand the frustration of not being able to remember your account password. Don't worry, I'm here to assist you in resetting it and regaining access to your account. To reset your account password, please follow these simple steps: 1. Start by visiting our website's login page at {{Website URL}}. 2. Look for the \"Forgot Password\" option, usually located below the login fields, and click on it. 3. You'll be redirected to a password reset page where you need to enter your email address associated with your account. 4. Once you've entered your email address, click the \"Reset Password\" button. 5. An email containing further instructions and a link to reset your password will be sent to the email address provided. 6. Check your inbox and maybe even your spam or junk folder, just in case the email got misplaced. 7. Open the email and follow the guided steps to set a new, strong password for your account. If you encounter any difficulties during the password reset process or if you have any further questions, please don't hesitate to reach out to our customer support team. We're available 24/7 and will be more than happy to assist you. Remember, we are here to support you every step of the way. Your account will be up and running again in no time!",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "can I close a standard account?",
+    "prompt": "can I close a standard account?",
+    "response": "Thank you for your inquiry about closing a standard account. We understand that circumstances may change, and it's important to have control over the closure process. To assist you further, could you please provide us with some additional details such as your account number or any specific concerns you have regarding the closure? This will enable us to guide you through the necessary steps and ensure a smooth experience. Rest assured, we're here to help you every step of the way.",
+    "reference": "We appreciate your inquiry about closing your standard account. We understand that you may have various reasons for wanting to close your account, and we want to assist you with the process. To close your standard account, you can either contact our customer support team through our website or follow the steps outlined in our account closure procedure. Don't worry, we're here to guide you through the process and address any questions or concerns you may have along the way. Remember, your satisfaction is our top priority, and we're committed to ensuring a smooth and hassle-free account closure experience for you.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "delete_account"
+  },
+  {
+    "instruction": "how do I see how long it takes for the item to arrive?",
+    "prompt": "how do I see how long it takes for the item to arrive?",
+    "response": "We understand your curiosity about tracking the delivery time of your item. To provide you with an accurate estimate, could you please share the {{Tracking Number}} or {{Order Number}} associated with your purchase? With this information, we can promptly check the status of your shipment and give you an estimated arrival date. Your patience is greatly appreciated as we work together to ensure a smooth delivery experience. How has your overall experience been so far?",
+    "reference": "We appreciate your desire to monitor the progress and estimated arrival time of your item. To provide you with accurate information, I kindly ask you for the {{Tracking Number}} or {{Order Number}}. With this information, I will be able to give you the precise delivery timeline. Thank you for your cooperation and patience.",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_period"
+  },
+  {
+    "instruction": "want assistance checking how soon can i expect the product",
+    "prompt": "want assistance checking how soon can i expect the product",
+    "response": "We understand your eagerness to receive updates on the estimated arrival of your product. To provide you with accurate information, could you please provide us with the {{Order Number}} or {{Tracking Number}}? With this information, we will be able to track your shipment and give you an estimate of when it is expected to arrive. Your patience is greatly appreciated as we work together to ensure a smooth delivery experience for you.",
+    "reference": "We understand that you're looking for assistance in determining the estimated delivery time for your product. To provide you with accurate information, could you please provide us with the {{Order Number}} or {{Tracking Number}}? With these details, we will be able to check the status of your order and give you a precise estimate of when you can expect your product to arrive. We appreciate your cooperation in this matter.",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_period"
+  },
+  {
+    "instruction": "can you help me place an order?",
+    "prompt": "can you help me place an order?",
+    "response": "I'll take care of it! I'm here to assist you in placing your order. Please provide me with the details of the items you would like to purchase, such as the quantity, size, color, or any specific requirements you may have. Once I have all the necessary information, I will guide you through the process step by step, ensuring that you have a seamless experience from start to finish. Let's work together to make this ordering journey enjoyable and successful for you!",
+    "reference": "Absolutely, I'm here to assist you in placing your order! I can guide you through the entire process, from selecting the items you want to purchase to finalizing the payment. Just let me know what items you are interested in, and I'll make sure your ordering experience with us is exceptional. Together, we'll ensure a seamless and enjoyable journey towards owning your desired products.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "why I can't enter a different delivery address valid",
+    "prompt": "why I can't enter a different delivery address valid",
+    "response": "I'm sorry to hear that you're having trouble entering a different delivery address. Let's work together to resolve this issue. To better assist you, could you please provide more details about the specific error message or any other relevant information? This will help me identify the problem and guide you towards finding a solution. Thank you for your cooperation, and I look forward to resolving this matter promptly.",
+    "reference": "I understand your frustration with not being able to enter a different valid delivery address. There could be a few reasons why you're experiencing this issue. Here are some possible solutions to try: 1. Check the address format: Make sure you're entering the address correctly and in the required format. Double-check for any typos or missing details. 2. Use a valid address: Ensure that the address you're entering is a recognized address. It should be a valid address within the supported regions or countries. 3. Clear cache and cookies: Sometimes, clearing your browser's cache and cookies can resolve technical issues. Try clearing them and then attempt to enter the different delivery address again. 4. Update your browser: Outdated or unsupported browser versions can sometimes cause issues. Make sure you're using the latest version of your browser or try using a different browser altogether. 5. Contact customer support: If none of the above solutions work, it's best to reach out to our customer support team. They will be able to investigate the issue further and provide you with personalized assistance. Please give these suggestions a try, and if you continue to face difficulties, don't hesitate to let me know. I'm here to help you navigate through this situation and find a resolution that works for you.",
+    "mode": "qlora",
+    "category": "SHIPPING",
+    "intent": "set_up_shipping_address"
+  },
+  {
+    "instruction": "help adding an article to purchase {{Order Number}}",
+    "prompt": "help adding an article to purchase {{Order Number}}",
+    "response": "We understand that you need assistance with adding an article to your purchase with the number #{{Order Number}}. We apologize for any inconvenience caused by this issue. To help you resolve it, could you please provide us with more details about the specific article you would like to add? This will allow us to assist you accurately and efficiently. Thank you for bringing this to our attention, and we appreciate your patience as we work towards resolving this matter promptly.",
+    "reference": "Thanks for dropping us a line to us for assistance with adding an article to your purchase with order number {{Order Number}}. We understand that you would like to modify your order and we're here to help. Could you please provide us with the details of the article you wish to add? This will enable us to assist you effectively in making the necessary changes. We appreciate your collaboration and aim to ensure your complete satisfaction with your purchase.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "change_order"
+  },
+  {
+    "instruction": "can you help me see the withdrawal charge?",
+    "prompt": "can you help me see the withdrawal charge?",
+    "response": "I'll do my best! I can assist you in checking the withdrawal charge for your account. Please provide me with your account details so that I can access the necessary information.",
+    "reference": "I'll get right on it! I'd be happy to help you view the withdrawal charge. To do so, you can log in to your account and navigate to the \"Withdrawal Fees\" section. You should find all the information you need regarding the withdrawal charge there. If you have any further questions, please don't hesitate to ask.",
+    "mode": "qlora",
+    "category": "CANCEL",
+    "intent": "check_cancellation_fee"
+  },
+  {
+    "instruction": "can you help me to file a fucking customer reclamation?",
+    "prompt": "can you help me to file a fucking customer reclamation?",
+    "response": "I'm truly sorry to hear that you're frustrated with your experience, and I apologize for any inconvenience caused. Your feedback is extremely valuable to us, and we take all complaints seriously. To assist you in filing a customer reclamation, please provide me with the details of your concern so that I can guide you through the process effectively. Rest assured, we will address your issue promptly and work towards finding a satisfactory resolution. How may I further assist you today?",
+    "reference": "I've picked up that you are seeking assistance to file a customer reclamation, and I apologize for any dissatisfaction or frustration you may have experienced. Your feedback is crucial to us, and I'm here to support you through the process. To ensure I provide you with the right guidance, could you please share the details of your complaint? Your insight will help us address the issue effectively and work towards a resolution.",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "complaint"
+  },
+  {
+    "instruction": "I have got to change to the {{Account Type}} account, how to do it?",
+    "prompt": "I have got to change to the {{Account Type}} account, how to do it?",
+    "response": "Sure! I'm thrilled that you're considering upgrading to our prestigious {{Account Type}} account. Let me guide you through the process step by step: 1. Access Your Account: Begin by logging into your current account on our platform. 2. Profile Settings: Once logged in, navigate to your '{{Settings}}' or '{{Profile}}' section. 3. Upgrade Option: Look for an option labeled '{{Upgrade Account}}' or '{{Account Change}}'. 4. Select {{Account Type}} Account: Choose the '{{Account Type}}' from the available options. 5. Finalize the Switch: Follow the prompts provided on the screen to complete the upgrade process. If you encounter any difficulties along the way or if you have additional questions, please don't hesitate to reach out. We value your decision to upgrade and are here to ensure a seamless transition. Enjoy all the exclusive benefits that come with your new {{Account Type}} account!",
+    "reference": "I'm on it! I'm thrilled to assist you in upgrading to our exceptional {{Account Type}} account. Let's make this transition smooth and rewarding: 1. **Access Your Account:** Begin by logging into our platform. 2. **Account Settings:** Once inside, navigate to your account settings or profile section. 3. **Upgrade Options:** Look for an option labeled \"Upgrade\" or \"Switch Account Type\". 4. **Select {{Account Type}} Account:** Choose the \"{{Account Type}} Account\" option from the available list. 5. **Finalize the Switch:** Follow the on-screen instructions to complete the upgrade process. If you encounter any challenges or have further questions, please don't hesitate to reach out. Your decision to upgrade is commendable and the numerous benefits of the {{Account Type}} account await you. Let's make sure you experience the full power of our platform!\"",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "switch_account"
+  },
+  {
+    "instruction": "problems with cancelling order {{Order Number}}",
+    "prompt": "problems with cancelling order {{Order Number}}",
+    "response": "I'm sorry to hear that you're experiencing difficulties canceling your purchase of item {{Order Number}}. I understand how frustrating this can be, but don't worry, I'm here to help you resolve the issue. To better assist you, could you please provide me with more details about the problems you encountered during the cancellation process? This will allow us to find an appropriate solution tailored to your specific situation. Thank you for bringing this to our attention, and we appreciate your patience as we work towards resolving this matter.",
+    "reference": "I've grasped that you're facing difficulties while trying to cancel order {{Order Number}}, and I'm here to assist you in resolving this issue. Rest assured, we'll work together to find a solution. To better assist you, could you please provide more details about the specific problems you are encountering? This will allow me to offer you tailored guidance and help us resolve the issue efficiently. Feel free to share any error messages you've received or describe the steps you've taken so far. I'm listening attentively and will do my best to find the best possible solution. Remember, you can count on our dedicated customer support team if you prefer to troubleshoot the problem directly with a representative. Don't hesitate to reach out to them during {{Customer Support Hours}} at {{Customer Support Phone Number}}. They'll be more than happy to assist you. Thank you for your patience, and we'll work together to resolve this issue and ensure your satisfaction.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "I have to see in which cases can I request a reimbursement",
+    "prompt": "I have to see in which cases can I request a reimbursement",
+    "response": "Sure! I completely understand your need for clarity on the situations where you can request a reimbursement. Let me provide you with an overview: 1. **Product/Service Defect:** If you receive a product or service that has a defect or doesn't meet the description provided, you would typically be eligible for a reimbursement. 2. **Cancellation within Grace Period:** Should you change your mind about a purchase and decide to cancel it within the specified grace period, you should generally be able to request a reimbursement. 3. **Unauthorized Charges:** If you notice any charges on your account that you didn't authorize or recognize, we will investigate them thoroughly and assist you accordingly. 4. **Event Cancellation:** In the unfortunate event of a cancellation without a rescheduled date, if you purchased tickets for an event, you may qualify for a reimbursement. 5. **Duplicate Charges:** If you discover duplicate charges for the same item, please inform us immediately so that we can rectify the situation promptly. 6. **Non-receipt of Goods:** If you haven't received your ordered goods within the expected timeframe, you might be eligible for a reimbursement. It's important to note that specific vendors or service providers may have variations in their refund policies. Therefore, I",
+    "reference": "I'm on it! I completely understand your need to explore the situations in which you can request a reimbursement. Let's dive into it together. 1. **Product/Service Defect:** If the product or service you received has a defect or does not meet the description provided, you typically have grounds to request a reimbursement. 2. **Cancellation within Grace Period:** Changing your mind within the designated grace period? No worries! You are usually eligible for a reimbursement. 3. **Unauthorized Charges:** If you notice any charges on your account that you did not authorize or recognize, please notify us immediately to investigate and assist you further. 4. **Event Cancellation:** Purchased tickets to an event that got canceled without being rescheduled? In such cases, you should be able to request a reimbursement. 5. **Duplicate Charges:** If you have been charged multiple times for the same item, please reach out to us so we can rectify the situation promptly and issue a reimbursement if necessary. 6. **Non-receipt of Goods:** If you have not received the product within the expected timeframe, please let us know as soon as possible, as this may make you eligible for a reimbursement. Please keep in mind that individual vendors or service providers may have specific refund policies, so it's always advisable to review their terms and conditions or reach out to them directly for a comprehensive understanding. If you have any specific concerns or need assistance with a particular order, please provide me with the relevant details, such as the {{Order Number}}, and I'll be more than happy to assist you further. Is there anything else I can help you with today?",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "check_refund_policy"
+  },
+  {
+    "instruction": "can you help me to delete something from order {{Order Number}}?",
+    "prompt": "can you help me to delete something from order {{Order Number}}?",
+    "response": "I'll take care of it! I'm here to assist you with deleting an item from your order number {{Order Number}}. To ensure accuracy, could you please provide the specific details of the item you would like to remove? This will allow us to proceed with the necessary modifications promptly. Thank you for reaching out to us; we appreciate your cooperation in making sure your order meets your expectations.",
+    "reference": "I'm not mistaken your request to delete an item from order number {{Order Number}}. It's important to us that you have full control over your order and we're here to assist you. Could you please provide more details about the item you would like to delete? This will allow us to make the necessary adjustments and ensure your complete satisfaction.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "change_order"
+  },
+  {
+    "instruction": "can you help me cancel purchase {{Order Number}}?",
+    "prompt": "can you help me cancel purchase {{Order Number}}?",
+    "response": "I'll take care of it! I'm here to assist you with canceling your purchase with the order number {{Order Number}}. Let's go through the process together: 1. **Access Your Account**: Start by logging into your {{Online Company Portal Info}} using your credentials. 2. **Locate Your Orders**: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. **Find the Relevant Purchase**: Look for the purchase associated with the order number {{Order Number}} and click on it. 4. **Initiate Cancellation**: Within the purchase details page, you should find an option labeled '{{Online Order Interaction}}'. Please select this option. 5. **Complete Any Further Steps**: The system may prompt you to confirm the cancellation or provide feedback. Follow the instructions provided. If you encounter any difficulties during the process or have additional questions, our dedicated team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or via Live Chat on our website at {{Website URL}}. We're committed to ensuring your satisfaction throughout this experience.",
+    "reference": "I've ascertained that you need assistance with canceling your purchase of the product associated with the order number {{Order Number}}. Your satisfaction is our utmost priority, and I'm here to help you through this process. To cancel your purchase, please follow these steps: 1. Sign in to your account: Access our platform by logging in to your {{Online Company Portal Info}}. 2. Navigate to Your Orders: Once logged in, go to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. Locate Your Purchase: Find the purchase with the order number {{Order Number}} and click on it to view the details. 4. Initiate Cancellation: Look for the option labeled '{{Online Order Interaction}}' associated with your purchase and select it. 5. Complete the Cancellation Process: Follow any additional prompts or instructions provided by the system to finalize the cancellation. If you encounter any difficulties during the process or have any further questions, please don't hesitate to reach out. Our dedicated support team is available during {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat feature on our website at {{Website URL}}. We appreciate your understanding and apologize for any inconvenience caused.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "i need help with opening my platinum account",
+    "prompt": "i need help with opening my platinum account",
+    "response": "I'm glad you contacted us to us for assistance in opening your {{Account Category}} account! I'm here to guide you through the process step by step, ensuring that you have all the information you need. To get started, could you please provide me with your full name, email address, and a preferred username? Once I have these details, I'll be able to assist you further and ensure a smooth experience throughout. Rest assured, we prioritize security and privacy, so your personal information will be handled with utmost care. Let's embark on this journey together!",
+    "reference": "That's fantastic! I'm here to provide all the assistance you need in opening your {{Account Category}} account. Let's get started! Could you please provide me with your full name, email address, and a preferred username? Once I have these details, I'll guide you step-by-step through the account creation process, ensuring you have a seamless experience. Rest assured, your security and privacy are of utmost importance to us. Every piece of information you share with us will be protected diligently.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "create_account"
+  },
+  {
+    "instruction": "help me subscribe to ur newsletter",
+    "prompt": "help me subscribe to ur newsletter",
+    "response": "I'll do my best! I'm here to assist you in subscribing to our newsletter. It's great that you're interested in staying updated with the latest news, offers, and promotions from us. To get started, could you please provide me with your email address? Once I have it, I will ensure that you receive all the exciting content straight to your inbox. Rest assured, we value your privacy and will handle your information securely. Thank you for choosing to be part of our community!",
+    "reference": "I appreciate your interest in subscribing to our newsletter! I'm here to assist you with the process. Could you please provide me with your email address? Once I have that, I will promptly subscribe you to our newsletter, ensuring you receive our latest updates, news, and promotions.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "want help seeing ur pzyment options",
+    "prompt": "want help seeing ur pzyment options",
+    "response": "I'm happy to help! I'm here to assist you in exploring our available payment methods. We offer various convenient options to cater to your preferences. Here's an overview of the payment modalities we accept: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express for seamless transactions. - **PayPal:** A widely recognized online payment platform that provides secure and hassle-free payments. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Mobile Wallets:** We also accept popular mobile wallets such as Apple Pay and Google Pay for quick and contactless transactions. If you have any specific questions or need further assistance regarding these payment methods, please feel free to let me know. I'm here to ensure you have all the information you need to make a choice that suits you best.",
+    "reference": "We appreciate your inquiry and expressing your interest in viewing our payment options. I'm here to guide you! We offer a wide range of convenient and secure methods to ensure a seamless checkout experience. Here's a list of our accepted payment options: - **Credit/Debit Card:** We accept major cards like Visa, Mastercard, and American Express, providing a quick and secure way to make payments. - **PayPal:** A popular online payment platform that offers an extra layer of security and ease of use. - **Bank Transfer:** This option allows you to transfer funds directly from your bank account to ours. - **Apple Pay:** If you're an Apple user, you can use Apple Pay for a fast and secure payment experience. - **Google Pay:** Google Pay allows you to make quick and easy payments using your Google account. If you need assistance with any of these payment methods or have any further questions, feel free to let me know. I'm here to assist you every step of the way!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "give me information about the cancellation of a {{Account Type}} account",
+    "prompt": "give me information about the cancellation of a {{Account Type}} account",
+    "response": "Thank you for your inquiry regarding the cancellation of your {{Account Type}} account. I understand that you would like to know more about this process, and I'm here to assist you. To cancel your {{Account Type}} account, please follow these steps: 1. Log in to your account on our website or mobile app. 2. Navigate to the account settings or profile section. 3. Look for the option to manage or cancel your subscription. 4. Follow the prompts or instructions provided to initiate the cancellation process. If you encounter any difficulties or have further questions during the cancellation process, please don't hesitate to reach out to our customer support team. They will be happy to guide you through it step by step. We appreciate your understanding and hope to serve you again soon!",
+    "reference": "Thank you for getting in touch to us regarding the cancellation of your {{Account Type}} account. I understand that you are looking for information on how to cancel your account, and I'm here to assist you. To cancel your {{Account Type}} account, you can follow these steps: 1. Log into your account on our website. 2. Navigate to the account settings or profile section. 3. Look for the cancellation or close account option. 4. Follow the prompts or instructions provided to complete the cancellation process. Please note that the exact steps may vary depending on the platform or service you are using. If you are unsure or unable to locate the cancellation option, I recommend reaching out to our customer support team for further assistance. They will be able to guide you through the process and answer any specific questions you may have. Once again, thank you for reaching out, and we appreciate your understanding as we assist you with canceling your {{Account Type}} account.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "delete_account"
+  },
+  {
+    "instruction": "i have got to contact customer support how can i do it",
+    "prompt": "i have got to contact customer support how can i do it",
+    "response": "Thank you for reaching out! I completely understand your need to contact our customer support team. To get in touch with us, you can reach out through various channels such as phone, email, or live chat. Our dedicated team is available during {{Customer Support Hours}} to assist you with any questions or concerns you may have. Please let me know if there's anything else I can help you with.",
+    "reference": "We're here for you! I'm aware that you have a need to contact our customer support team. We have multiple channels available for your convenience. You can reach our customer support through our website chat, by emailing us at support@example.com, or by calling our dedicated support line at {{Customer Support Phone Number}}. Don't hesitate to reach out if you have any further questions or concerns. We're here to help!",
+    "mode": "qlora",
+    "category": "CONTACT",
+    "intent": "contact_customer_service"
+  },
+  {
+    "instruction": "what do Ihave to do to acquire some of your item?",
+    "prompt": "what do Ihave to do to acquire some of your item?",
+    "response": "Thank you for expressing interest in acquiring our items! To make the process as smooth as possible, we have several options available for you. You can visit our website and browse through our collection of products. Once you find an item that catches your eye, simply add it to your cart or click on the \"Buy Now\" button. If you prefer personalized assistance, you can reach out to our customer service team who will be more than happy to help you with any questions or concerns regarding your purchase. We strive to provide exceptional service throughout every step of the way, ensuring that you have a delightful experience from start to finish. Let us know how we can assist you further!",
+    "reference": "Thank you for your interest in acquiring some of our items! To make a purchase, you can follow these simple steps: 1. Browse our website/catalog to explore the items available for purchase. 2. Once you find the item(s) you'd like to acquire, click on it to view more details. 3. If you're satisfied with the item and want to proceed with the purchase, select the desired quantity and add it to your shopping cart. 4. Review your shopping cart to ensure you've selected the correct items and quantities. You may also choose to add or remove items at this stage. 5. Proceed to the checkout page. Here, you'll need to provide your billing and shipping details. If you're a new customer, you may need to create an account. 6. Choose your preferred payment method and complete the payment process. Our website is secured, ensuring the safety of your personal and financial information. 7. Once the payment is successful, you'll receive an order confirmation email with the details of your purchase, including the estimated delivery date. If you encounter any difficulties throughout the process or have any specific questions, don't hesitate to reach out. We're here to assist you every step of the way. Happy shopping!\"",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "help lodging a consumer claim",
+    "prompt": "help lodging a consumer claim",
+    "response": "I'm sorry to hear that you need assistance in lodging a consumer claim. Your feedback is important to us, and we want to ensure that your concerns are addressed promptly and effectively. To help you with this process, could you please provide me with more details about the nature of your claim? This will allow us to better understand your situation and guide you through the necessary steps. Rest assured, we are committed to resolving any issues you may have and appreciate your patience as we work towards a resolution.",
+    "reference": "I'm truly sorry to hear that you need assistance with lodging a consumer claim. Your concern is of utmost importance to us, and I'm here to guide you through the process. To ensure that your claim is handled properly and efficiently, I kindly request you to provide me with some details regarding your complaint. Specifically, I would greatly appreciate it if you could provide me with the nature of the issue, any supporting documents or evidence, and any communication you may have had with our organization thus far. With this information, I will be able to assist you better and ensure that the appropriate department addresses your claim promptly. Thank you for your cooperation, and I look forward to helping you resolve this matter.",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "complaint"
+  },
+  {
+    "instruction": "i do not know how to unsubscribe to ur corporate newslegter",
+    "prompt": "i do not know how to unsubscribe to ur corporate newslegter",
+    "response": "I've realized that you're unsure about the process of unsubscribing from our corporate newsletter. I apologize for any confusion or inconvenience caused. To assist you further, could you please provide me with your email address? Once I have this information, I will be able to guide you through the steps required to unsubscribe from our newsletter promptly. Rest assured, we respect your decision and value your privacy. Your satisfaction is important to us, and we want to ensure a seamless experience for you.",
+    "reference": "I've grasped that you're unsure about how to unsubscribe from our corporate newsletter. I'm here to guide you through the process. To unsubscribe, you can simply click on the \"Unsubscribe\" link at the bottom of any newsletter email you receive from us. Alternatively, you can reply to the email and request to be removed from the mailing list. If you're encountering any difficulties with the unsubscribe process, please provide me with your email address, and I'll personally ensure your removal from our newsletter distribution. We appreciate your interest in our company updates, and if there's anything else I can assist you with, please don't hesitate to let me know.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "I have to check when will my package arrive",
+    "prompt": "I have to check when will my package arrive",
+    "response": "We understand your eagerness to track the progress of your package and know its estimated arrival time. To provide you with accurate information, could you please provide us with the {{Tracking Number}} or {{Order Number}}? With this information, we can give you an update on the expected delivery date. Your patience is greatly appreciated as we work together to ensure a smooth delivery experience for you.",
+    "reference": "We understand your eagerness to track the progress of your package and receive an estimated delivery date. To assist you further, could you please provide us with the {{Tracking Number}} or {{Order Number}}? With this information, we can quickly look up the details and provide you with the most accurate update regarding your package's arrival. Your patience is greatly appreciated as we strive to ensure your satisfaction.",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_period"
+  },
+  {
+    "instruction": "I need assistance to lodge a claim against your organization",
+    "prompt": "I need assistance to lodge a claim against your organization",
+    "response": "I'm sorry to hear that you're facing an issue and require assistance in lodging a claim against our organization. Your feedback is important to us, and we want to ensure that your concerns are addressed promptly and effectively. To help you with this process, I kindly request you to provide me with the details of your claim, including any relevant documentation or evidence. This will enable us to thoroughly investigate the matter and take appropriate action. Rest assured, we are committed to resolving your claim as efficiently as possible and restoring your satisfaction. How can I assist you further?",
+    "reference": "I've decoded that you require assistance in lodging a claim against our organization, and I'm here to help you through the process. Filing a claim can be a complex task, but rest assured that I will provide you with the necessary guidance and support. Please provide me with the details of your claim, such as the nature of the issue, any supporting documentation, and your preferred method of communication. With this information, we can initiate the claim process and work towards a resolution.",
+    "mode": "qlora",
+    "category": "FEEDBACK",
+    "intent": "complaint"
+  },
+  {
+    "instruction": "i dont know what i have to do to receive a compensation",
+    "prompt": "i dont know what i have to do to receive a compensation",
+    "response": "I've grasped that you're unsure about the steps involved in receiving compensation, and I'm here to guide you through it. To initiate the process, it's important to gather all relevant information related to your situation, such as details of any incidents or issues that led to your request for compensation. This will help us understand the context better and provide you with appropriate guidance. Additionally, familiarizing yourself with our company's policies regarding compensation can also be beneficial. Once we have these essential pieces of information, we can work together towards finding the most suitable solution tailored to your specific case. Remember, your satisfaction is our top priority, and we'll do everything we can to ensure a fair resolution.",
+    "reference": "I understood, you're unsure about the steps you need to take to receive compensation. I'm here to assist you and provide guidance on the process. To begin, could you please provide me with details about the situation that requires compensation? Once I have a clear understanding, I can help you navigate through the necessary procedures and ensure that you receive the compensation you deserve. Remember, I'm here to support you every step of the way, so please don't hesitate to share any additional information or concerns you may have.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "get_refund"
+  },
+  {
+    "instruction": "I have got to check the payment options, how do I do it?",
+    "prompt": "I have got to check the payment options, how do I do it?",
+    "response": "Thank you for reaching out! I'm here to assist you in checking our available payment methods. To view our accepted payment options, simply visit our website and navigate to the \"Payment Methods\" section. You'll find detailed information about each method, including credit/debit cards, PayPal, bank transfers, Apple Pay, and Google Wallet. If you need any further guidance or have specific questions regarding a particular payment option, please don't hesitate to let me know. I'm here to ensure that your experience with us is seamless and convenient every step of the way!",
+    "reference": "I appreciate your interest in checking our payment options! To provide you with the information you need, you can simply visit our website and navigate to the \"Payment\" or \"Checkout\" section. There, you will find a detailed list of all the accepted payment methods. If you have any questions or need further assistance, our customer support team is available to guide you through the process. We want to ensure that you have a seamless experience while exploring our payment options.",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "see what hours I can get in touch with customer assistance",
+    "prompt": "see what hours I can get in touch with customer assistance",
+    "response": "Thank you for reaching out! I understand your need to know the operating hours when you can reach our dedicated customer assistance team. Our customer service representatives are available during {{Customer Support Hours}}. They will be more than happy to assist you with any questions or concerns you may have. Please feel free to let me know if there's anything else I can help you with.",
+    "reference": "Grateful for your contact! I get the sense that you would like to know the hours during which you can get in touch with our customer assistance team. Our dedicated team is available to assist you during {{Customer Support Hours}}. You can reach us at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. Please feel free to contact us during these hours, and we will be more than happy to help you with any questions or concerns you may have.",
+    "mode": "qlora",
+    "category": "CONTACT",
+    "intent": "contact_customer_service"
+  },
+  {
+    "instruction": "I don't know how I could unsubscribe to the newsletter",
+    "prompt": "I don't know how I could unsubscribe to the newsletter",
+    "response": "I've realized that you're unsure about the process of unsubscribing from our newsletter. Don't worry, I'm here to help! To unsubscribe, please visit our website and navigate to the \"Newsletter\" section in your account settings. From there, you should find an option to manage your subscription preferences. If you encounter any difficulties or have further questions, feel free to reach out to our customer support team who will be more than happy to assist you. We appreciate your interest in our content and respect your decision to opt-out if it no longer aligns with your needs.",
+    "reference": "I've understood, you may be unsure about how to unsubscribe from our newsletter. Allow me to guide you through the process. To unsubscribe, you can simply click on the \"unsubscribe\" link at the bottom of any newsletter email you receive from us. Alternatively, you can visit our website and navigate to the newsletter subscription section, where you should find an option to unsubscribe. If you're encountering any issues or need further assistance, please don't hesitate to let me know.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "I need to speak to someone",
+    "prompt": "I need to speak to someone",
+    "response": "We're here for you! I'm aware that you need to speak to someone, and I'm here to assist you with that. Our team of dedicated human representatives is available to help you with any questions or concerns you may have. Please bear with me while I connect you to the right person who can provide further assistance. Your patience is greatly appreciated.",
+    "reference": "Happy to hear from you! I truly understand that you need to speak to someone for assistance. Our team of dedicated human agents is here to help you. To expedite the process, could you please provide some more details about the specific issue or question you have? This will enable us to connect you with the most suitable representative who can provide the best support. Your satisfaction is our priority, and we're committed to resolving your concerns. While we gather the necessary information, please bear with us for a moment.",
+    "mode": "qlora",
+    "category": "CONTACT",
+    "intent": "contact_human_agent"
+  },
+  {
+    "instruction": "I have got to list the payment modalities, help mne",
+    "prompt": "I have got to list the payment modalities, help mne",
+    "response": "Thank you for reaching out! I'm here to assist you in listing our available payment methods. We offer a range of convenient options to cater to your preferences: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express for seamless transactions. - **PayPal:** A widely recognized online payment platform that provides secure and hassle-free payments. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Mobile Wallets:** We also accept popular mobile wallets such as Apple Pay and Google Pay for quick and contactless transactions. If you need more information about any specific method or if there's anything else I can assist you with, please let me know. Your satisfaction is our top priority!",
+    "reference": "Thank you for reaching out! I completely understand that you would like assistance in listing our available payment methods. Here's a concise overview of the different options we offer: - **Credit/Debit Card:** We accept major card brands such as Visa, Mastercard, and American Express. - **PayPal:** A popular and secure online payment method used worldwide. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Apple Pay:** An easy and convenient payment method for Apple users. - **Google Wallet:** Google's payment system for fast and seamless checkouts. These are just a few of the payment modalities we have available. If you need more information or have any specific questions, please feel free to let me know. Rest assured, I'm here to help and guide you through the process!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "how can I switch to the {{Account Type}} account?",
+    "prompt": "how can I switch to the {{Account Type}} account?",
+    "response": "I'll take care of it! I'm thrilled that you're interested in switching to our esteemed {{Account Type}} account: 1. **Access Your Account:** Begin by logging into our platform using your credentials. 2. **Profile Management:** Once inside, navigate to your '{{Settings}}' or '{{Profile}}' section. 3. **Upgrade Option:** Look for an option labeled '{{Upgrade Account}}' or '{{Account Change}}'. 4. **Select {{Account Type}} Account:** Choose the '{{Account Type}}' from the available options. 5. **Finalize the Switch:** Follow the on-screen instructions to complete the transition. If you encounter any challenges along the way or have additional questions, please don't hesitate to reach out. We value your decision to upgrade and are here to ensure a smooth experience. Get ready to unlock a world of exclusive benefits with your new {{Account Type}} account!",
+    "reference": "I'll do my best! I understand your desire to switch to our {{Account Type}} account. Let me guide you through the process: 1. Access Your Account: Begin by logging into our platform. 2. Account Settings: Once inside, locate the '{{Settings}}' or '{{Profile}}' section. 3. Account Type: Within these sections, you'll find an option called '{{Account Change}}' or '{{Upgrade Account}}'. 4. Free Account Selection: Choose the '{{Account Type}}' option from the available list. 5. Confirm and Save: Follow the on-screen prompts to confirm your decision and save the changes. If you encounter any difficulties or have any additional questions, please don't hesitate to reach out. I'm here to ensure a smooth transition and assist with anything you need. Enjoy the benefits of our {{Account Type}} account!\"",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "switch_account"
+  },
+  {
+    "instruction": "can you help me see in which cases can I ask for refunds?",
+    "prompt": "can you help me see in which cases can I ask for refunds?",
+    "response": "I'll do my best! I completely understand your desire to have clarity on the situations where you can request a refund. Let me provide you with an overview: 1. **Product/Service Defect:** If you receive a product or service that has a defect or doesn't meet the description provided, you would typically be eligible for a refund. 2. **Cancellation within Grace Period:** Should you change your mind about a purchase and decide to cancel it within the specified grace period, you should generally be able to request a refund. 3. **Unauthorized Charges:** If you notice any charges on your account that you didn't authorize or recognize, we will investigate them thoroughly and assist you accordingly. 4. **Event Cancellation:** In the unfortunate event of a cancellation without a rescheduled date, if you purchased tickets for an event, you may qualify for a refund. 5. **Duplicate Charges:** If you discover duplicate charges for the same item, please inform us immediately so that we can rectify the situation promptly. 6. **Non-receipt of Goods:** If you haven't received your ordered product within the expected timeframe, you might be eligible for a refund. It's important to note that each vendor or service provider may have specific nuances when it",
+    "reference": "I'll get right on it! I'm here to assist you in understanding the cases in which you can request refunds. Let's dive into it: 1. **Product/Service Defect:** If you receive a product or service that has a defect or doesn't match the description, you typically have grounds for a refund. 2. **Cancellation within Grace Period:** Should you change your mind about a purchase and cancel it within the specified grace period, you should be eligible for a refund. 3. **Unauthorized Charges:** If there are charges on your account that you didn't authorize or recognize, please let us know immediately. We'll investigate and assist you appropriately. 4. **Event Cancellation:** If you've purchased tickets to an event that gets canceled and doesn't have a rescheduled date, you would typically be entitled to a refund. 5. **Duplicate Charges:** If you notice duplicate charges for the same item, please reach out to us so we can address the issue and arrange a refund for you. 6. **Non-receipt of Goods:** If you haven't received your ordered product within the expected delivery timeframe, you may qualify for a refund. Please keep in mind that refund policies may vary by vendor or service provider. Therefore, it's advisable to review their specific terms and conditions or contact them directly for a complete understanding of their refund process. If you have any specific concerns or need assistance with a particular order, please provide me with the necessary details, such as the order number, and I'll be more than happy to look into it for you. Is there anything else I can help you with today?",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "check_refund_policy"
+  },
+  {
+    "instruction": "what is order {{Order Number}} crrent status",
+    "prompt": "what is order {{Order Number}} crrent status",
+    "response": "Thank you for reaching out! I'm here to assist you with checking the current status of your order with the number {{Order Number}}. To provide you with accurate information, could you please confirm if this is indeed the correct order number? Once I have the correct details, I'll be able to guide you on how to check the status.",
+    "reference": "Thank you for getting in touch with us! I understand that you would like to know the current status of your order with the order number {{Order Number}}. To provide you with accurate information, I kindly request you to share a few more details about your order, such as the purchase date or any reference numbers associated with it. Once I have this information, I'll be able to assist you further and provide you with the most up-to-date status of your order.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "track_order"
+  },
+  {
+    "instruction": "I want assistance buying a few of your item",
+    "prompt": "I want assistance buying a few of your item",
+    "response": "Thank you for reaching out! I'm thrilled to assist you in purchasing the items you're interested in. To ensure a smooth and satisfying experience, could you please provide me with more details about the specific items you would like to buy? This will help me guide you through the process and make sure you have all the information you need to make an informed decision.",
+    "reference": "Thank you for your interest in purchasing a few of our items! I'm here to provide you with the guidance you need to make a successful purchase. To help you better, could you please provide more details about the specific items you would like to buy? Once I have the information, I'll be able to assist you with the next steps and ensure a smooth and satisfying shopping experience.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "I want help unsubscribing to your company newsletter",
+    "prompt": "I want help unsubscribing to your company newsletter",
+    "response": "I've realized that you're seeking assistance with unsubscribing from our company newsletter. I apologize for any inconvenience caused, and I'm here to guide you through the process. To unsubscribe, please provide me with the email address you used to subscribe to our newsletter, and I'll ensure that you are promptly removed from our mailing list. Rest assured, we respect your decision and value your privacy. If there's anything else I can assist you with, please let me know.",
+    "reference": "I see what you mean your desire to unsubscribe from our company newsletter. Your feedback is valuable to us, and we want to ensure that our communication aligns with your preferences. To assist you with unsubscribing, could you please provide me with the email address you used to subscribe? Once I have the required information, I will promptly process your request and ensure that you are removed from our newsletter subscriber list. Additionally, if there is any specific reason behind your decision to unsubscribe, we would appreciate hearing it, as it helps us improve our content and address any concerns you may have. Thank you for reaching out to us, and we look forward to resolving this for you.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "getting invoice from three purchases ago",
+    "prompt": "getting invoice from three purchases ago",
+    "response": "I'm on the same page, your request to retrieve the invoice from three purchases made in the past. Let me assist you with that. Could you please provide me with some additional information? Specifically, I would need the purchase numbers or any other relevant details related to these purchases. With this information, I will be able to locate the invoices for you efficiently. Rest assured, I am here to help you every step of the way.",
+    "reference": "I'm on it! I fully understand that you're looking to obtain an invoice for a purchase made three transactions ago. To assist you further, could you please provide me with the necessary details such as the specific purchase number or any other information associated with the transaction? This will greatly aid me in locating the invoice and providing you with the necessary assistance. Thank you!",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "instruction": "will you give m information about the PIN retrieval?",
+    "prompt": "will you give m information about the PIN retrieval?",
+    "response": "I'll do my best! I'm here to provide you with all the necessary information regarding the process of retrieving your PIN code. Losing access to your account can be quite frustrating, but worry not, as we have a straightforward solution in place. To retrieve your PIN code, please follow these steps: 1. Visit our platform's \"{{Account Recovery Page URL}}\". 2. Look for the option labeled \"{{PIN Retrieval}}\" and click on it. 3. You may be asked to verify your identity through various means such as providing personal details or answering security questions. This is done to ensure the security of your account. 4. Once your identity has been verified, you will receive an email containing instructions on how to reset your PIN code. Please check your inbox, including any spam or junk folders, just in case. 5. Follow the instructions provided in the email carefully to set up a new PIN code for your account. If you encounter any difficulties during this process or if you need further assistance, don't hesitate to reach out to our dedicated support team at {{Customer Support Phone Number}} or through the Live Chat feature on our website at {{Website URL}}. We're committed to helping you regain access to your account and ensuring a smooth experience throughout the",
+    "reference": "I'll make it happen! I'm here to provide you with all the information you need regarding the retrieval of your PIN. Here's a step-by-step guide to assist you: 1. Begin by accessing the \"{{Login Page URL}}\" of our platform. 2. Look for the option that says \"{{Forgot PIN}}\" and click on it. 3. You will be prompted to enter your email address or username associated with your profile. 4. Once you've entered the necessary information, an email with instructions on how to retrieve your PIN will be sent to you. 5. Make sure to check your inbox, spam, or junk folders in case the email gets redirected. 6. Follow the instructions in the email to successfully retrieve your PIN. Remember, if you encounter any issues throughout this process or have any further questions, feel free to reach out to me. I'm here to provide you with the guidance and support you need to regain access to your PIN.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "can you help me asking for refunds?",
+    "prompt": "can you help me asking for refunds?",
+    "response": "I'll take care of it! I'm here to assist you in the process of requesting refunds. It can be frustrating when you're faced with the need to ask for refunds, but rest assured that I will guide you through every step of the way. To begin, could you please provide some more details about your situation? This will allow me to better understand your specific circumstances and tailor my guidance accordingly. Once we have a clear understanding, we can work together towards finding a satisfactory resolution.",
+    "reference": "I've decoded that you are seeking assistance in asking for refunds. I'm here to support you every step of the way. To begin, could you provide me with more details about your situation? Specifically, it would be helpful to know the reason for your request and any relevant information related to the refund. With this information, I can guide you through the appropriate steps and ensure that you have a seamless experience. Rest assured, I'm well-equipped to provide you with the necessary guidance to help you successfully request your refund.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "get_refund"
+  },
+  {
+    "instruction": "how can i check the status of purchase {{Order Number}}",
+    "prompt": "how can i check the status of purchase {{Order Number}}",
+    "response": "Thank you for reaching out! I'm here to assist you with checking the current status of your purchase with the order number {{Order Number}}. To do so, please visit our website and navigate to the '{{Online Order Interaction}}' section. There, you will find all the details regarding the progress of your purchase, including its estimated delivery date. If you have any further questions or need additional assistance, feel free to let me know. I'm committed to ensuring that you have a seamless experience throughout this process!",
+    "reference": "We're listening! I'm keyed into the fact that you would like to check the status of your purchase with order number {{Order Number}}. To do so, you can visit our website and click on the 'Order History' section. There, you will find the current status of your purchase. If you need any further assistance or have any other questions, feel free to let me know. I'm here to help you every step of the way!",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "track_order"
+  },
+  {
+    "instruction": "I don't have a {{Account Type}} account, help registering",
+    "prompt": "I don't have a {{Account Type}} account, help registering",
+    "response": "Thank you for reaching out! I'm here to assist you with the registration process for our platform. To get started, please provide me with your full name, email address, and a preferred username. Once we have these details, we can proceed with creating your {{Account Type}} account. Rest assured that your information will be handled securely and in accordance with our privacy policy. Let's make sure you're part of our community soon!",
+    "reference": "Thank you for getting in touch to us for assistance with registering for a {{Account Type}} account. We're here to help you through the process step by step. To start, could you please provide us with your full name, email address, and a preferred username? Once we have these details, we'll guide you through the registration process, ensuring you have all the information you need. Rest assured that the security of your personal information is of utmost importance to us. We're committed to keeping your data safe and protected.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "create_account"
+  },
+  {
+    "instruction": "find my bill from {{Person Name}}",
+    "prompt": "find my bill from {{Person Name}}",
+    "response": "I'm on the same wavelength, your need to locate your bill associated with Mr. {{Client Last Name}}. Let me assist you in finding that information. Could you please provide me with any additional details such as the date range or any specific keywords related to the bill? This will help me narrow down the search and provide you with accurate results. Rest assured, I am here to guide you every step of the way.",
+    "reference": "Sure! I understand your request to find the bill from {{Salutation}} Jones. To assist you better, could you please provide me with any additional details such as the {{Date Range}} or any specific information related to the bill? This will help me locate the bill more easily and provide you with the accurate information you need. Thank you!",
+    "mode": "qlora",
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  },
+  {
+    "instruction": "i need assistance checking what methods for delivery i have",
+    "prompt": "i need assistance checking what methods for delivery i have",
+    "response": "I'll take care of it! I'm here to assist you in exploring the various methods we offer for delivery. Let's dive into your options: 1. Standard Shipping: This is our most popular option, typically arriving within {{Date Range}} business days. It's perfect if you're not in a rush. 2. Expedited Shipping: If you need your items sooner, this option ensures delivery within {{Date Range}} business days. 3. Overnight Shipping: For those urgent needs, we offer overnight shipping, guaranteeing next business day delivery. 4. In-Store Pickup: If you prefer a more hands-on approach, you can choose to pick up your order from one of our convenient {{Store Location}}. These options may vary based on factors such as location, item availability, and other conditions. If you have any specific concerns or questions about these methods, please feel free to ask. I'm here to ensure that you have all the information you need to make an informed decision.",
+    "reference": "Absolutely! I'm here to help you discover the various delivery methods available to you. Let's take a look at your options: 1. Standard Shipping: This is our regular shipping option and typically takes {{Date Range}} business days for delivery. 2. Expedited Shipping: If you need your items a little faster, you can choose expedited shipping, which delivers within {{Date Range}} business days. 3. Overnight Shipping: For urgent needs, we offer overnight shipping, ensuring your items will arrive the next business day. 4. In-Store Pickup: If you prefer to collect your items in person, you can opt for the convenient in-store pickup option at one of our {{Store Location}}. Each method has its own benefits, and the availability may vary depending on your location. If you have any specific concerns or questions, feel free to ask. I'm here to provide further assistance and guide you through the process.",
+    "mode": "qlora",
+    "category": "DELIVERY",
+    "intent": "delivery_options"
+  },
+  {
+    "instruction": "I can't check if there is anything new on the compensation",
+    "prompt": "I can't check if there is anything new on the compensation",
+    "response": "I'm sorry to hear that you're having trouble checking for any updates regarding your compensation. I understand how important it is for you to stay informed about the progress of your case. Let me assist you in resolving this issue promptly. Could you please provide me with some additional details, such as the date when you last attempted to check for updates or any error messages you encountered? This information will help us investigate further and find a suitable solution for you. Thank you for bringing this to our attention, and rest assured, we'll do everything we can to ensure a resolution.",
+    "reference": "I'm sorry to hear that you're unable to check for any updates on the compensation. Rest assured, I'm here to assist you. To provide you with the most accurate and up-to-date information, could you please provide me with your account or reference number? With that information, I'll be able to look into the status of your compensation and provide you with any new updates. Thank you for your cooperation, and I appreciate your patience as we work together to resolve this matter.",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "track_refund"
+  },
+  {
+    "instruction": "i do not know what to do to cancel purchase {{Order Number}}",
+    "prompt": "i do not know what to do to cancel purchase {{Order Number}}",
+    "response": "I've realized you're unsure about the steps to take in order to cancel your purchase with the order number {{Order Number}}. Don't worry, I'm here to guide you through it! To initiate the cancellation process, please follow these instructions: 1. Sign into Your Account: Access our platform by signing in to your {{Online Company Portal Info}} using your credentials. 2. Locate Your Order History: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section of your account. 3. Find the Relevant Purchase: Look for the purchase associated with the order number {{Order Number}} and click on it to view the details. 4. Initiate Cancellation: Within the order details page, you should find an option labeled '{{Online Order Interaction}}'. Please select this option to proceed with the cancellation request. 5. Confirm Cancellation: The system may prompt you to confirm the cancellation. Follow any additional prompts or provide feedback as required. If you encounter any difficulties during the process or have further questions, our dedicated team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}} or use the Live Chat feature on our website at {{Website URL}}",
+    "reference": "I catch on to the fact that you're unsure about the steps to take in order to cancel your purchase with the number {{Order Number}}. Don't worry, I'm here to help you out. To cancel your purchase, please follow these simple steps: 1. Sign in to your account: Access our platform by logging in to your {{Online Company Portal Info}}. 2. Find your purchase: Once logged in, navigate to the '{{Online Order Interaction}}' or '{{Online Order Interaction}}' section. 3. Locate your purchase: Look for the purchase with the order number {{Order Number}} and click on it for more details. 4. Initiate cancellation: You should see an option labeled '{{Online Order Interaction}}' associated with your purchase. Please select this option. 5. Follow any further instructions: The system may prompt you to confirm the cancellation or provide feedback. Please follow the instructions accordingly. If you encounter any difficulties or have any further questions, our dedicated team is available to assist you. You can reach us during {{Customer Support Hours}} at {{Customer Support Phone Number}}, or you can use the Live Chat feature on our {{Website URL}}. We are committed to ensuring your satisfaction and will do our best to make the cancellation process as smooth as possible.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "cancel_order"
+  },
+  {
+    "instruction": "wanna check what payment methods uaccept",
+    "prompt": "wanna check what payment methods uaccept",
+    "response": "I'll do my best! I'm here to assist you in checking the payment methods we accept. We offer a wide range of convenient options for our customers, including: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express. - **PayPal:** A popular online payment method that's secure and widely used. - **Bank Transfer:** This allows you to make direct payments from your bank account. - **Apple Pay:** If you're an Apple user, you can take advantage of this quick and easy payment option. - **Google Wallet:** Google's payment system is another fast and reliable choice. These are just a few examples of the payment methods we accept. If you have any specific questions or need further assistance with any of these options, please let me know. I'm here to help!",
+    "reference": "Certainly! I'm here to assist you in checking our accepted payment methods. Our company offers a wide range of convenient options to ensure a seamless payment experience. Here's a list of our accepted payment methods: - Credit/Debit Card: We accept all major credit and debit cards, including Visa, Mastercard, and American Express. - PayPal: A trusted and secure online payment platform. - Bank Transfer: You can make direct payments from your bank account. - Apple Pay: If you're an Apple user, you can easily make payments using Apple Pay. - Google Wallet: Enjoy the convenience of Google's payment system for quick and easy checkouts. If you need further assistance or have any questions about any of these payment methods, please feel free to ask. Your satisfaction is our top priority, and we're here to support you every step of the way!",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "help me to reset the pass of my user account",
+    "prompt": "help me to reset the pass of my user account",
+    "response": "I'll take care of it! I'm here to assist you in resetting the password for your user account. Let's go through this process together: 1. First, visit our platform's \"{{Login Page URL}}\". 2. Look for the option that says \"{{Forgot Password}}\" and click on it. 3. You will be prompted to enter the email address associated with your user account. Please provide the correct email address. 4. Once you've entered your email address, an email containing instructions to reset your password will be sent to your inbox. If you don't see it in your main inbox, please check your spam or junk folder as well. 5. Follow the instructions provided in the email carefully to create a new password for your user account. Remember, if you encounter any difficulties during this process or have any further questions, feel free to reach out to me. I'm here to ensure a smooth experience for you!\"",
+    "reference": "I understand how crucial it is to regain access to your user account. Don't worry, I'm here to guide you through the process of resetting your password. Follow these steps: 1. Begin by visiting the login page on our platform. 2. Look for the \"Forgot Password\" option and click on it. 3. Enter the email address associated with your user account. 4. Keep an eye on your inbox for an email with instructions on how to reset your password. If you don't see it in your main inbox, check your spam or junk folders. 5. Once you receive the email, follow the provided instructions to create a new, secure password. If you encounter any difficulties or need further assistance, don't hesitate to reach out to me. I'm here to support you throughout the entire process.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "I need help to edit the address",
+    "prompt": "I need help to edit the address",
+    "response": "Sure! I can assist you with editing your shipping address. Please provide me with the new address details, including any specific changes or modifications you would like to make.",
+    "reference": "Certainly! If you require assistance editing your address, our support team is here to help. Please provide us with the specific changes you would like to make, and we will guide you through the process.",
+    "mode": "qlora",
+    "category": "SHIPPING",
+    "intent": "change_shipping_address"
+  },
+  {
+    "instruction": "where can I find information about a password retrieval?",
+    "prompt": "where can I find information about a password retrieval?",
+    "response": "I'll do my best! I'm here to guide you on where to find detailed information about password retrieval. To access the comprehensive resources, please visit our website at {{Website URL}}. On our homepage, navigate to the \"Help\" or \"Support\" section, usually located in the top menu bar. There, you should find a link labeled \"Password Retrieval\" or something similar. Clicking on that will lead you to a dedicated page with step-by-step instructions, FAQs, and other valuable information regarding password recovery processes. If you encounter any difficulties or have further questions along the way, don't hesitate to reach out to our customer support team through live chat or phone. They're available {{Customer Support Hours}} at {{Customer Support Phone Number}}. Remember, we're always here to assist you throughout your journey towards regaining access to your account.",
+    "reference": "We're here to help to us. I understand that you are looking for information about how to retrieve your password. You're in the right place, and I'm here to guide you through the process. To find the necessary information about password retrieval, please visit our support page on our website. On the support page, you can find a dedicated section for password recovery. It will provide you with step-by-step instructions and answers to frequently asked questions to assist you in retrieving your password. If you have any further questions or need additional assistance, please don't hesitate to ask. Our support team is here to provide guidance and ensure a smooth recovery of your password.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "recover_password"
+  },
+  {
+    "instruction": "could you help me list your accepted payment modalities?",
+    "prompt": "could you help me list your accepted payment modalities?",
+    "response": "I'll do my best! I'm here to assist you in listing our accepted payment methods. We offer a variety of convenient options for our valued customers, including: - **Credit/Debit Card:** You can use major cards like Visa, Mastercard, and American Express for seamless transactions. - **PayPal:** A trusted online payment platform that provides secure and hassle-free payments. - **Bank Transfer:** This option allows you to make direct payments from your bank account. - **Apple Pay:** If you're an Apple user, you can take advantage of the quick and easy payment method. - **Google Wallet:** Google's payment system offers fast checkouts for quick and convenient purchases. These are just a few examples of the payment methods we accept. If you have any specific questions or need further assistance with any of these options, please feel free to let me know. Your satisfaction is our top priority!",
+    "reference": "Positively! I'm delighted to provide you with a comprehensive list of our accepted payment methods. Here they are: - Credit/Debit Card: We accept major card brands like Visa, Mastercard, and American Express. - PayPal: A widely used and secure online payment platform. - Bank Transfer: You can make direct payments from your bank account. - Apple Pay: An easy and convenient payment method for Apple users. - Google Wallet: Google's fast and seamless payment system. If you have any further questions or need assistance with any of these methods, feel free to let me know. I'm here to ensure that your experience with us is as hassle-free and convenient as possible.",
+    "mode": "qlora",
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  },
+  {
+    "instruction": "i cant sign up want assistance to report a signup issue",
+    "prompt": "i cant sign up want assistance to report a signup issue",
+    "response": "We're sorry to hear that you're facing difficulties with the sign-up process. We understand how frustrating it can be when you encounter issues during registration. Rest assured, we're here to assist you in reporting any problems you may have encountered. To better help you, could you please provide more details about the specific issue you're experiencing? This will allow us to investigate and resolve the problem as quickly as possible. Your feedback is invaluable to us, and we appreciate your patience while we work towards finding a solution.",
+    "reference": "We apologize for any inconvenience you're facing with the sign-up process. We understand that encountering difficulties while signing up can be frustrating, and we appreciate you reaching out to us for assistance. Our team is here to help you report the issue and find a solution. Please provide us with more details about the specific problem you're encountering, such as any error messages or steps that are not working as expected. With this information, we'll be able to investigate and address the sign-up issue promptly. We value your feedback and are committed to ensuring a smooth and seamless sign-up experience for you.",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "registration_problems"
+  },
+  {
+    "instruction": "tell me about cancellling the subscription to ur newsletter",
+    "prompt": "tell me about cancellling the subscription to ur newsletter",
+    "response": "I'll do my best! I understand that you would like information on canceling your subscription to our newsletter. We value your feedback, so please let me know if there's anything specific you'd like assistance with regarding the cancellation process. Our goal is to ensure a seamless experience for you, and we're here to help every step of the way.",
+    "reference": "I see that you're interested in learning about cancelling your subscription to our newsletter. I apologize if our content hasn't met your expectations or if you no longer wish to receive updates from us. To cancel your subscription, you can visit our website and navigate to the newsletter settings page. There, you'll find an option to unsubscribe or manage your subscription preferences. If you encounter any difficulties or require further assistance, please let me know, and I'll be more than happy to help you through the process. We value your feedback and appreciate the time you've spent as part of our newsletter community. Is there anything specific you'd like to know or any other concerns you'd like to address? Your insights are invaluable to us as we continuously strive to improve our services.",
+    "mode": "qlora",
+    "category": "SUBSCRIPTION",
+    "intent": "newsletter_subscription"
+  },
+  {
+    "instruction": "how do I acquire several articles?",
+    "prompt": "how do I acquire several articles?",
+    "response": "Thank you for your interest in acquiring multiple articles from us! To make the process as smooth as possible, we have a few options available to suit your needs. You can either visit our website and browse through our collection of articles, selecting the ones you want to purchase. Alternatively, you may reach out to our customer service team who will be more than happy to assist you with finding and ordering the specific articles you require. We strive to provide exceptional service throughout this entire journey, ensuring that you have a delightful experience while acquiring those articles you desire. Let me know if there's anything else I can help you with along the way!",
+    "reference": "Thank you for your interest in acquiring several articles! I'm here to guide you through the process. To make a purchase, you can visit our website and browse through our collection of articles. Once you find the ones you like, simply add them to your cart. If you need any assistance in selecting the articles or have any specific requirements, feel free to reach out to our customer support team. They are available {{Customer Support Hours}} at {{Customer Support Phone Number}} or through the Live Chat on our website at {{Website URL}}. We want your shopping experience to be as smooth and enjoyable as possible, so don't hesitate to ask for help along the way. Happy shopping!",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "how can I use the freemium account?",
+    "prompt": "how can I use the freemium account?",
+    "response": "I'll take care of it! I'm thrilled to guide you through utilizing our {{Account Category}} account: 1. **Access Your Account:** Begin by logging into our platform using your credentials. 2. **Profile Navigation:** Once inside, locate the '{{Settings}}' or '{{Profile}}' section. 3. **Switching Options:** Within these sections, keep an eye out for an option labeled '{{Upgrade Account}}' or '{{Account Change}}'. 4. **Select {{Account Category}}:** Choose the '{{Account Type}}' from the available options. 5. **Finalize the Transition:** Follow the on-screen prompts to complete the switch to the {{Account Category}} account. If you encounter any challenges during this process or have additional inquiries, please don't hesitate to reach out. We're here to ensure your experience with the {{Account Category}} account is seamless and enjoyable. Get ready to unlock a range of exciting features and benefits!\"",
+    "reference": "I'm thrilled to assist you in maximizing the benefits of our freemium account! Let me provide you with a comprehensive guide on how to make the most out of it: 1. Sign Up: If you don't have an account yet, head over to our website and create a new account. It's quick and easy! 2. Login: Once you have registered, log in using your credentials to access your freemium account. 3. Account Dashboard: After logging in, you will be taken to your account dashboard. This is where you can view and manage all aspects of your account. 4. Explore Features: Take your time to explore the various features available to freemium account holders. This may include access to limited features, basic analytics, or a restricted version of our services. 5. Upgrade Options: As you navigate through the platform, you may come across options to upgrade to a higher-tier account. These upgraded accounts often offer additional benefits and enhanced functionalities. Feel free to explore these options if you are interested in unlocking more features. 6. Support and Resources: Should you encounter any challenges or have any questions while using the freemium account, don't hesitate to reach out to our customer support team. They are available 24/7 and more than happy to assist you. Remember, our freemium account is a great way to get started and experience the value of our services. If you find that you need access to more advanced features, you can always consider upgrading to a higher-tier account. I hope this guidance helps you navigate and utilize the freemium account effectively. Should you require any further assistance, please feel free to reach out. Enjoy your experience with our platform!",
+    "mode": "qlora",
+    "category": "ACCOUNT",
+    "intent": "switch_account"
+  },
+  {
+    "instruction": "i need help earning several articles",
+    "prompt": "i need help earning several articles",
+    "response": "Thank you for reaching out! I'm here to assist you in acquiring the articles you're interested in. To better understand your needs, could you please provide more details about the specific articles you would like to earn? This will enable me to guide you through the process and ensure that you have all the necessary information to make an informed decision.",
+    "reference": "We're here to help to us for assistance in acquiring several articles. I appreciate your proactive approach in seeking guidance. To help you with this, I would need some more information. Could you please let me know which specific articles you are interested in? Once I have the details, I'll be able to provide you with the necessary steps to earn those articles efficiently.",
+    "mode": "qlora",
+    "category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "instruction": "assistance to see ur reimbursement policy",
+    "prompt": "assistance to see ur reimbursement policy",
+    "response": "I'll do my best! I'm here to assist you in understanding our reimbursement policy. Our company strives to provide fair and transparent policies for our valued customers like yourself. Here's an overview of our reimbursement process: 1. **Product/Service Defect:** If the product or service you purchased has a defect, is damaged, or doesn't meet your expectations as described, you may be eligible for a refund. 2. **Cancellation within Grace Period:** Should you change your mind about a purchase and decide to cancel it within the specified grace period, we will gladly process a refund. 3. **Unauthorized Charges:** In case you notice any unauthorized charges on your account related to purchases from us, please reach out to us immediately so that we can investigate and assist you accordingly. 4. **Event Cancellation:** If you have purchased tickets for an event that gets canceled without a rescheduled date, you would typically be entitled to a refund. 5. **Duplicate Charges:** If you discover duplicate charges for the same item on your billing statement, please inform us promptly, and we will rectify the situation by issuing a refund. 6. **Non-receipt of Goods:** If you haven't received your ordered product within the expected delivery timeframe, please let",
+    "reference": "Thank you for reaching out! I understand your need for assistance in understanding our reimbursement policy. Let me guide you through it. Here at {{Company Name}}, we strive to provide our customers with a hassle-free refund process. Our reimbursement policy covers various scenarios where you may be eligible for a refund. 1. **Product/Service Defect:** If you receive a defective product or the service does not meet your expectations, you may request a refund. 2. **Cancellation within Grace Period:** If you change your mind about a purchase and cancel within the specified grace period, you should be eligible for a refund. 3. **Unauthorized Charges:** If you notice any unauthorized charges on your account, please let us know, and we will investigate and assist you with a refund. 4. **Event Cancellation:** In the unfortunate event that an event you purchased tickets for is canceled and not rescheduled, you are usually entitled to a refund. 5. **Duplicate Charges:** If you have been billed multiple times for the same item or service, we will help you resolve the issue and process a refund if necessary. 6. **Non-receipt of Goods/Services:** If you have not received the ordered goods or services within the expected timeframe, we will work with you to resolve the issue and provide a refund if appropriate. Please keep in mind that specific vendors or service providers may have additional terms and conditions for refunds. It is always recommended to review their policies or reach out to them directly for further clarification. If there's a specific order or situation you would like me to look into, please provide the relevant details, such as the order number or any other information, and I will be more than happy to assist you further. I hope this information clarifies our reimbursement policy for you. Is there anything else I can help you with?",
+    "mode": "qlora",
+    "category": "REFUND",
+    "intent": "check_refund_policy"
+  }
+]

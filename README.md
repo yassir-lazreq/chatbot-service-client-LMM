@@ -30,7 +30,7 @@ bash scripts/train_remote.sh qlora
 - **LoRA Config:** `r=16`, `alpha=32`, `dropout=0.05`, targeting all linear layers (`q/k/v/o/gate/up/down_proj`), effective batch size 16 (4 × 4 grad accumulation), lr `2e-4`, early stopping on validation loss.
 - **QLoRA Config:** 4-bit NF4 quantization + double quantization + `paged_adamw_8bit` + gradient checkpointing.
 - **Hardware used:** Nvidia RTX 3090 (24GB VRAM).
-- Adapters are saved to `adapters/lora/` and `adapters/qlora/`. Fetch them back with `scp -r user@host:/app/adapters/lora adapters/`.
+- Adapters are saved to `adapters/lora/` and `adapters/qlora/` and synced back to the repo after training.
 
 ## Evaluation
 Run on the GPU instance after adapters exist:
@@ -44,19 +44,23 @@ The pipeline generates `data/eval/{baseline,lora,qlora}_outputs.json`, computes 
 
 ### Results
 
-**Evaluation metrics (BLEU / ROUGE-L / BERTScore):** the GPU evaluation for the current adapters is still running; the numbers in the table below are the historical **5-sample CPU check** from `notebooks/02_evaluation.ipynb`, kept for reference only.
+**GPU evaluation on 100 held-out test samples** (`EVAL_LIMIT=100`, RTX 3090, generated with `bash scripts/eval_all.sh`; full precision values in `results/metrics.csv`):
 
-| Model | BLEU | ROUGE-L | Training | VRAM Usage |
-|-------|------|---------|----------|------------|
-| Base  | 5.52 | 0.18    | -        | -          |
-| LoRA  | **14.58** | **0.32** | ~5h 10m (10 epochs) | ~18 GB |
-| QLoRA | pending (GPU eval) | pending (GPU eval) | ~4h 55m (best epoch 3 of 5, early stop) | ~8 GB |
+| Model | BLEU | ROUGE-1 | ROUGE-2 | ROUGE-L | BERTScore-F1 | Training | VRAM Usage |
+|-------|------|---------|---------|---------|--------------|----------|------------|
+| Base  | 6.64  | 0.366 | 0.097 | 0.194 | 0.859 | -        | -          |
+| LoRA  | 20.92 | 0.491 | 0.258 | 0.326 | 0.894 | ~5h 10m (10 epochs) | ~18 GB |
+| **QLoRA** | **30.98** | **0.579** | **0.305** | **0.413** | **0.919** | ~4h 55m (best epoch 3 of 5, early stop) | ~8 GB |
+
+- BLEU is corpus BLEU on the 0–100 scale (sacrebleu); ROUGE and BERTScore (roberta-large) are on the 0–1 scale.
+- QLoRA (epoch-3 adapters in `adapters/qlora/`) outperforms both the base model and the LoRA adapter on every metric.
+- A 20-sample human-evaluation sheet (seed 42) is written to `results/human_eval.csv` for manual relevance/coherence/fluency scoring (1–5).
+- Earlier **5-sample CPU check** values (`notebooks/02_evaluation.ipynb`: Base BLEU 5.52 / ROUGE-L 0.18, LoRA BLEU 14.58 / ROUGE-L 0.32) are superseded by the GPU evaluation above and kept for reference only.
 
 **QLoRA retraining (RTX 3090, 4-bit NF4 + `paged_adamw_8bit`):**
 - Config: `r=16`, `alpha=32`, dropout `0.05`, lr `2e-4` cosine, effective batch 16 (4 × 4), `max_seq_length=512`, evaluated once per epoch (1,344 steps), early stopping patience 2.
 - Validation `eval_loss`: epoch 1 `0.5786`, epoch 2 `0.5566`, **epoch 3 `0.5503` (best)**, epoch 4 `0.5574`, epoch 5 `0.5851` → early stop at epoch 5.
 - Train loss `0.4946`; runtime ~4h 55m. The best epoch-3 adapter is saved in `adapters/qlora/` (with tokenizer files). The earlier 1-epoch adapter is backed up on the GPU instance as `adapters/qlora_epoch1_backup/`.
-- Final BLEU/ROUGE/BERTScore for Base, LoRA and QLoRA will be populated in `results/metrics.csv` when the GPU evaluation finishes.
 
 **Overfitting analysis (LoRA):**
 Training loss dropped to 0.20, while validation loss reached a minimum of **0.56 at Epoch 4** and rose to 0.97 by Epoch 10. Early stopping is now enabled by default (`--patience 2`) to stop near that point.
