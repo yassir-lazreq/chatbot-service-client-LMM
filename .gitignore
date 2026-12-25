@@ -11,6 +11,9 @@ data/processed/*.arrow
 data/processed/dataset_info.json
 data/processed/state.json
 
+# Local model artifacts (merged weights, GGUF)
+models/
+
 # Logs
 results/training_logs/*.log
 

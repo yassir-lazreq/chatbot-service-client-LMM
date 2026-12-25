@@ -97,7 +97,55 @@ streamlit run app/streamlit_app.py --server.port 8501
 |------------|--------------|---------------|
 | ![Base model](docs/screenshots/base_model.png) | ![LoRA](docs/screenshots/lora.png) | ![QLoRA](docs/screenshots/qlora.png) |
 
+### Local CPU inference (merged QLoRA via Ollama)
+vLLM needs a CUDA GPU, so for local use on a CPU-only machine the best QLoRA adapter is merged into the base model, converted to GGUF, quantized to `Q4_K_M` and imported into [Ollama](https://ollama.com). Ollama serves it through an OpenAI-compatible API (`http://localhost:11434/v1`), so any OpenAI client can use it without a GPU.
+
+> Note: Ollama's `ADAPTER` directive did not work for this adapter, so the merge is done offline with PEFT math and the result is served as a standalone model.
+> `Q4_K_M` model size: **~940 MB** (986 MB in Ollama, ~1.2 GB loaded at `num_ctx 4096` per `ollama ps`); measured on an i5-1135G7 CPU at **~7–10 tokens/s**.
+
+```powershell
+# 1. Merge the QLoRA adapter into the Qwen2.5-1.5B-Instruct base (streaming, low RAM; ~3 GB output)
+.\.venv\Scripts\python.exe scripts\merge_adapter.py `
+    --base Qwen/Qwen2.5-1.5B-Instruct `
+    --adapter adapters/qlora `
+    --output models/qwen2.5-1.5b-qlora-merged
+
+# 2. Convert to GGUF (llama.cpp b4500 tools + convert_hf_to_gguf.py from the same tag)
+.\.venv\Scripts\python.exe -m pip install gguf sentencepiece
+python convert_hf_to_gguf.py models/qwen2.5-1.5b-qlora-merged `
+    --outfile models/qwen2.5-1.5b-qlora-f16.gguf --outtype f16
+# The converter only supports f32/f16/bf16/q8_0, and llama-quantize cannot requantize q8_0,
+# so go through f16 first and quantize down to Q4_K_M.
+llama-quantize.exe models\qwen2.5-1.5b-qlora-f16.gguf models\qwen2.5-1.5b-qlora-q4_k_m.gguf Q4_K_M
+
+# 3. Register the model in Ollama (uses the committed Modelfile)
+ollama create customer-support-qlora -f Modelfile
+```
+
+The committed `Modelfile` defaults to the system prompt used in training, temperature `0.7`, top-p `0.8`, top-k `20`, `num_ctx 4096`. The GGUF also carries the official Qwen ChatML chat template.
+
+Smoke test through the OpenAI-compatible endpoint:
+
+```python
+from openai import OpenAI
+
+client = OpenAI(base_url="http://localhost:11434/v1", api_key="ollama")
+resp = client.chat.completions.create(
+    model="customer-support-qlora",
+    messages=[
+        {"role": "system", "content": "You are a helpful and professional customer support assistant."},
+        {"role": "user", "content": "I can't remember my account password, where to reset it?"},
+    ],
+    temperature=0.7,
+    max_tokens=256,
+)
+print(resp.choices[0].message.content)
+```
+
+`app/streamlit_app.py` can also point at Ollama: set `VLLM_BASE_URL=http://localhost:11434/v1`, `VLLM_API_KEY=ollama`, `VLLM_QLORA_MODEL=customer-support-qlora` in `.env`. Streaming and multi-turn chat work. For maximum fidelity, rebuild the GGUF as `Q8_0` (1.6 GB, ~5 tokens/s) instead of `Q4_K_M`.
+
 ## Repository Structure
+- `Modelfile`: Ollama model definition for the locally merged QLoRA (Q4_K_M GGUF in gitignored `models/`).
 - `data/raw/`: cached raw HF dataset (gitignored).
 - `data/processed/`: `train.jsonl`, `validation.jsonl`, `test.jsonl` (CPU-prepared, uploaded to remote).
 - `data/eval/`: generated model predictions (`baseline/lora/qlora_outputs.json`).
@@ -106,8 +154,8 @@ streamlit run app/streamlit_app.py --server.port 8501
 - `src/training/`: `common.py`, `train_lora.py`, `train_qlora.py` (remote GPU only).
 - `src/evaluation/`: `metrics.py`, `human_eval.py`.
 - `adapters/`: trained LoRA adapter (`adapters/lora/`) and QLoRA adapter (`adapters/qlora/`).
-- `scripts/`: `setup_vast.sh`, `train_remote.sh`, `eval_all.sh`, `serve_vllm.sh`.
-- `app/`: Streamlit UI and Dockerfile.
+- `scripts/`: `setup_vast.sh`, `train_remote.sh`, `eval_all.sh`, `serve_vllm.sh`, `merge_adapter.py` (local CPU merge of the QLoRA adapter).
+- `app/`: Streamlit UI (`streamlit_app.py` for vLLM/Ollama OpenAI endpoints, `streamlit_local.py` for local transformers CPU fallback) and Dockerfile.
 - `results/`: `metrics.csv`, `human_eval.csv`, training logs (created by eval/training runs).
 - `notebooks/`: `01_data_exploration.ipynb`; `02_evaluation.ipynb` (legacy local CPU evaluation).
 - `docs/`: `architecture_notes.md`; `screenshots/` (Streamlit UI with Base / LoRA / QLoRA served via vLLM).
