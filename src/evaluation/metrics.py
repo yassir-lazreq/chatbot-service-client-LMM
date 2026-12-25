@@ -65,14 +65,16 @@ def _compute_rouge(references: List[str], predictions: List[str]) -> Dict[str, f
 
 
 def _compute_bertscore(references: List[str], predictions: List[str]) -> Dict[str, float]:
-    """BERTScore precision/recall/F1 (averaged)."""
-    result = _get_metric("bert_score").compute(
-        predictions=predictions, references=references, lang="en"
+    """BERTScore precision/recall/F1 (averaged) via the bert-score package."""
+    from bert_score import score as bert_score
+
+    precision, recall, f1 = bert_score(
+        predictions, references, lang="en", verbose=False
     )
     return {
-        "bertscore_precision": float(sum(result["precision"]) / len(result["precision"])),
-        "bertscore_recall": float(sum(result["recall"]) / len(result["recall"])),
-        "bertscore_f1": float(sum(result["f1"]) / len(result["f1"])),
+        "bertscore_precision": float(precision.mean()),
+        "bertscore_recall": float(recall.mean()),
+        "bertscore_f1": float(f1.mean()),
     }
 
 
