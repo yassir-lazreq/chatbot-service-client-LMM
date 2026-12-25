@@ -91,6 +91,12 @@ streamlit run app/streamlit_app.py --server.port 8501
 - `VLLM_BASE_URL`, `VLLM_MODEL`, `VLLM_LORA_MODEL`, `VLLM_QLORA_MODEL` configure the app (see `.env.example`).
 - `app/Dockerfile` containerizes the Streamlit UI (build from repo root: `docker build -f app/Dockerfile -t lmm-chatbot-ui .`).
 
+### Serving UI screenshots (vLLM + Streamlit)
+
+| Base model | LoRA adapter | QLoRA adapter |
+|------------|--------------|---------------|
+| ![Base model](docs/screenshots/vLLM%20base%20model%20test.png) | ![LoRA](docs/screenshots/vLLM%20Lora%20test.png) | ![QLoRA](docs/screenshots/vLLM%20QLora%20test.png) |
+
 ## Repository Structure
 - `data/raw/`: cached raw HF dataset (gitignored).
 - `data/processed/`: `train.jsonl`, `validation.jsonl`, `test.jsonl` (CPU-prepared, uploaded to remote).
@@ -104,4 +110,4 @@ streamlit run app/streamlit_app.py --server.port 8501
 - `app/`: Streamlit UI and Dockerfile.
 - `results/`: `metrics.csv`, `human_eval.csv`, training logs (created by eval/training runs).
 - `notebooks/`: `01_data_exploration.ipynb`; `02_evaluation.ipynb` (legacy local CPU evaluation).
-- `docs/`: `architecture_notes.md`.
+- `docs/`: `architecture_notes.md`; `screenshots/` (Streamlit UI with Base / LoRA / QLoRA served via vLLM).
