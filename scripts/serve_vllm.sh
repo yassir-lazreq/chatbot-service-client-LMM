@@ -42,7 +42,12 @@ fi
 
 ADAPTER_ARGS=()
 if [ "${#ADAPTER_MODULES[@]}" -gt 0 ]; then
-    ADAPTER_ARGS+=(--enable-lora --lora-modules "${ADAPTER_MODULES[@]}")
+    ADAPTER_ARGS+=(
+        --enable-lora
+        --max-loras "${#ADAPTER_MODULES[@]}"
+        --max-lora-rank 16
+        --lora-modules "${ADAPTER_MODULES[@]}"
+    )
 else
     echo "⚠️  No adapters found under adapters/lora or adapters/qlora; serving base model only." >&2
 fi

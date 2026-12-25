@@ -54,7 +54,17 @@ The pipeline generates `data/eval/{baseline,lora,qlora}_outputs.json`, computes 
 
 - BLEU is corpus BLEU on the 0–100 scale (sacrebleu); ROUGE and BERTScore (roberta-large) are on the 0–1 scale.
 - QLoRA (epoch-3 adapters in `adapters/qlora/`) outperforms both the base model and the LoRA adapter on every metric.
-- A 20-sample human-evaluation sheet (seed 42) is written to `results/human_eval.csv` for manual relevance/coherence/fluency scoring (1–5).
+
+**20-sample human-evaluation sheet** (`results/human_eval.csv`, seed 42, scored 1–5). These scores were filled by the AI coding assistant (LLM-assisted review), not by human annotators:
+
+| Model | Relevance | Coherence | Fluency |
+|-------|-----------|-----------|---------|
+| Base  | 2.95 | 4.30 | 4.90 |
+| LoRA  | 3.95 | 2.90 | 3.55 |
+| **QLoRA** | **4.75** | **4.90** | **4.85** |
+
+LoRA's lower coherence/fluency comes from 7/20 responses degenerating into leaked multi-turn dialogue, hashtags/emojis or other languages, and several truncations; QLoRA produced no degenerate responses. Full per-sample scores and notes are in `results/human_eval.csv`.
+
 - Earlier **5-sample CPU check** values (`notebooks/02_evaluation.ipynb`: Base BLEU 5.52 / ROUGE-L 0.18, LoRA BLEU 14.58 / ROUGE-L 0.32) are superseded by the GPU evaluation above and kept for reference only.
 
 **QLoRA retraining (RTX 3090, 4-bit NF4 + `paged_adamw_8bit`):**
