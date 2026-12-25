@@ -28,12 +28,12 @@ if [ -f ".env" ]; then
 fi
 
 : "${MODEL_NAME:=Qwen/Qwen2.5-1.5B-Instruct}"
-: "${EPOCHS:=10}"
+: "${EPOCHS:=6}"
 : "${BATCH_SIZE:=4}"
 : "${GRAD_ACCUM:=4}"
 : "${LEARNING_RATE:=2e-4}"
 : "${MAX_SEQ_LENGTH:=512}"
-: "${EVAL_STEPS:=200}"
+: "${EVAL_STEPS:=1344}"
 : "${PATIENCE:=2}"
 : "${SEED:=42}"
 : "${SYSTEM_PROMPT:=You are a helpful and professional customer support assistant.}"
